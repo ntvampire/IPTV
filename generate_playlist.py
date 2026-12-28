@@ -460,6 +460,12 @@ def load_manual_channels():
 
                 logo_url = find_local_logo(name, raw_tvg_id)
 
+                vlc_opts = []
+                http_opts = []
+                if "trace.plus" in url.lower():
+                    vlc_opts = ["http-referrer=https://trace.plus"]
+                    http_opts = ['#EXTHTTP:{"referer":"https://trace.plus"}']
+
                 channels.append(
                     {
                         "name": name,
@@ -468,8 +474,8 @@ def load_manual_channels():
                         "logo": logo_url or "",
                         "tvg_id": raw_tvg_id,
                         "audio_track": "",
-                        "vlc_opts": [],
-                        "http_opts": [],
+                        "vlc_opts": vlc_opts,
+                        "http_opts": http_opts,
                         "catchup_attrs": {},
                         "is_manual": True,
                     }
