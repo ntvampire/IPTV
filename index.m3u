@@ -3,41 +3,31 @@
 #EXTINF:-1 tvg-id="CGTN Русский" tvg-name="CGTN Русский" group-title="Общие" audio-track="rus",CGTN Русский
 http://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
 
-#EXTINF:-1 tvg-id="CGTN Русский HD" tvg-name="CGTN Русский HD" group-title="Общие" audio-track="rus",CGTN Русский HD
-https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-
 #EXTINF:-1 tvg-id="vmeste-rf" tvg-name="Вместе-РФ" tvg-logo="https://abc.doas.top/picons/vmeste-rf.png" group-title="Общие" audio-track="rus",Вместе-РФ
-http://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="vmeste-rf" tvg-name="Вместе-РФ HD" tvg-logo="https://abc.doas.top/picons/vmeste-rf.png" group-title="Общие" audio-track="rus",Вместе-РФ HD
 http://cdn-01.bonus-tv.ru:80/vmesterf/tracks-v1a1/index.m3u8
 
-#EXTINF:-1 tvg-id="zvezda" tvg-name="Звезда" tvg-logo="https://abc.doas.top/picons/zvezda.png" group-title="Общие" audio-track="rus",Звезда
-http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_sdhigh.m3u8
+#EXTINF:-1 tvg-id="vmeste-rf" tvg-name="Вместе-РФ HD" tvg-logo="https://abc.doas.top/picons/vmeste-rf.png" group-title="Общие" audio-track="rus",Вместе-РФ HD
+https://cdn-01.bonus-tv.ru/vmesterf/playlist.m3u8
 
-#EXTINF:-1 tvg-id="zvezda" tvg-name="Звезда (Архив)" tvg-logo="https://abc.doas.top/picons/zvezda.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Звезда (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
+#EXTINF:-1 tvg-id="zvezda" tvg-name="Звезда" tvg-logo="https://abc.doas.top/picons/zvezda.png" group-title="Общие" audio-track="rus",Звезда
+http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdlow.m3u8
 
 #EXTINF:-1 tvg-id="zvezda" tvg-name="Звезда HD" tvg-logo="https://abc.doas.top/picons/zvezda.png" group-title="Общие" audio-track="rus",Звезда HD
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 
+#EXTINF:-1 tvg-id="6680" tvg-name="Миллет" tvg-logo="http://epg.one/img2/6680.png" group-title="Общие",Миллет
+http://tv.ttk.mx:9021
+
 #EXTINF:-1 tvg-id="mir" tvg-name="Мир" tvg-logo="https://abc.doas.top/picons/mir.png" group-title="Общие" audio-track="rus",Мир
-https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+http://85.117.61.84/mir/index.m3u8
 
 #EXTINF:-1 tvg-id="mir" tvg-name="Мир (Архив)" tvg-logo="https://abc.doas.top/picons/mir.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Мир (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
 
-#EXTINF:-1 tvg-id="mir-pl7" tvg-name="Мир +7 (Архив)" tvg-logo="https://abc.doas.top/picons/mir-pl7.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Мир +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
-
 #EXTINF:-1 tvg-id="726" tvg-name="Мир HD" tvg-logo="http://epg.one/img2/726.png" group-title="Общие" audio-track="rus",Мир HD
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ntv" tvg-name="НТВ" tvg-logo="https://abc.doas.top/picons/ntv.png" group-title="Общие" audio-track="rus",НТВ
 http://cdn.ntv.ru/ntv0/tracks-v3a1/mono.m3u8
@@ -47,27 +37,20 @@ http://cdn.ntv.ru/ntv0/tracks-v3a1/mono.m3u8
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
 
-#EXTINF:-1 tvg-id="ntv-pl7" tvg-name="НТВ +7 (Архив)" tvg-logo="https://abc.doas.top/picons/ntv-pl7.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",НТВ +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_7/variant.m3u8
-
 #EXTINF:-1 tvg-id="ntv" tvg-name="НТВ HD" tvg-logo="https://abc.doas.top/picons/ntv.png" group-title="Общие" audio-track="rus",НТВ HD
 http://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="ntv-mir" tvg-name="НТВ-Мир" tvg-logo="https://abc.doas.top/picons/ntv-mir.png" group-title="Общие" audio-track="rus",НТВ-Мир
 http://85.117.61.97:8000/play/a01u/index.m3u8
 
-#EXTINF:-1 tvg-id="ntk-kz" tvg-name="НТК" tvg-logo="https://abc.doas.top/picons/ntk-kz.png" group-title="Общие",НТК
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
-
-#EXTINF:-1 tvg-id="2545" tvg-name="ОНТ HD" tvg-logo="http://epg.one/img2/2545.png" group-title="Общие" audio-track="rus",ОНТ HD
+#EXTINF:-1 tvg-id="ОНТ" tvg-name="ОНТ" group-title="Общие" audio-track="rus",ОНТ
 https://edge50.dc.beltelecom.by/ont/ont/chunklist_b5160000_sleng.m3u8
 
-#EXTINF:-1 tvg-id="otr" tvg-name="ОТР" tvg-logo="https://abc.doas.top/picons/otr.png" group-title="Общие" audio-track="rus",ОТР
-http://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
+#EXTINF:-1 tvg-id="ОНТ HD" tvg-name="ОНТ HD" group-title="Общие" audio-track="rus",ОНТ HD
+https://edge54.dc.beltelecom.by/ont/_definst_/ont/chunklist_w1304540193.m3u8
+
+#EXTINF:-1 tvg-id="otr" tvg-name="ОТР" tvg-logo="https://abc.doas.top/picons/otr.png" group-title="Общие",ОТР
+http://31.131.141.195:8000/play/1090/index.m3u8
 
 #EXTINF:-1 tvg-id="otr" tvg-name="ОТР (Архив)" tvg-logo="https://abc.doas.top/picons/otr.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ОТР (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
@@ -75,12 +58,7 @@ http://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
 
 #EXTINF:-1 tvg-id="pervy" tvg-name="Первый канал" tvg-logo="https://abc.doas.top/picons/pervy.png" group-title="Общие" audio-track="rus",Первый канал
-http://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
-
-#EXTINF:-1 tvg-id="pervy" tvg-name="Первый канал (Архив)" tvg-logo="https://abc.doas.top/picons/pervy.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Первый канал (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1  (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1  (AndroidTV/9) HlsWinkPlayer"}
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
+http://31.131.141.195:8000/play/1010/index.m3u8
 
 #EXTINF:-1 tvg-id="pervy-pl9" tvg-name="Первый канал +9 (Архив)" tvg-logo="https://abc.doas.top/picons/pervy-pl9.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Первый канал +9 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
@@ -90,81 +68,91 @@ https://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_1TV/variant.m3u8
 #EXTINF:-1 tvg-id="pervy" tvg-name="Первый канал HD" tvg-logo="https://abc.doas.top/picons/pervy.png" group-title="Общие" audio-track="rus",Первый канал HD
 https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/video.m3u8
 
-#EXTINF:-1 tvg-id="pervy-kanal-eu" tvg-name="Первый канал Европа" tvg-logo="https://abc.doas.top/picons/pervy-kanal-eu.png" group-title="Общие" audio-track="rus",Первый канал Европа
+#EXTINF:-1 tvg-id="pervy-kanal-eu" tvg-name="Первый канал Европа" tvg-logo="https://abc.doas.top/picons/pervy-kanal-eu.png" group-title="Общие",Первый канал Европа
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-3k_v5.m3u8
 
-#EXTINF:-1 tvg-id="5kanal-ru" tvg-name="Пятый канал" tvg-logo="https://abc.doas.top/picons/5kanal-ru.png" group-title="Общие" audio-track="rus",Пятый канал
-https://flussonic.mkpnet.ru/tv-a5ff8c7a86c8b951/video.m3u8
+#EXTINF:-1 tvg-id="5kanal-ru" tvg-name="Пятый канал" tvg-logo="https://abc.doas.top/picons/5kanal-ru.png" group-title="Общие",Пятый канал
+http://tv.ttk.mx:9004
 
 #EXTINF:-1 tvg-id="5kanal-ru" tvg-name="Пятый канал (Архив)" tvg-logo="https://abc.doas.top/picons/5kanal-ru.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Пятый канал (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
 
-#EXTINF:-1 tvg-id="5kanal-ru-pl7" tvg-name="Пятый канал +7 (Архив)" tvg-logo="https://abc.doas.top/picons/5kanal-ru-pl7.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Пятый канал +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_7/variant.m3u8
-
 #EXTINF:-1 tvg-id="piaty-int" tvg-name="Пятый канал Int." tvg-logo="https://abc.doas.top/picons/piaty-int.png" group-title="Общие" audio-track="rus",Пятый канал Int.
 http://178.124.153.123:44400/5kanal
+
+#EXTINF:-1 tvg-id="18" tvg-name="Рен ТВ" tvg-logo="http://epg.one/img2/2487.png" group-title="Общие",Рен ТВ
+http://185.23.80.23:8080/REN/index.m3u8
 
 #EXTINF:-1 tvg-id="rentv" tvg-name="Рен ТВ (Архив)" tvg-logo="https://abc.doas.top/picons/rentv.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Рен ТВ (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 
-#EXTINF:-1 tvg-id="rentv-pl7" tvg-name="Рен ТВ +7 (Архив)" tvg-logo="https://abc.doas.top/picons/rentv-pl7.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Рен ТВ +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_7/variant.m3u8
+#EXTINF:-1 tvg-id="18" tvg-name="Рен ТВ HD" tvg-logo="http://epg.one/img2/2487.png" group-title="Общие",Рен ТВ HD
+http://91.205.196.18:8000/play/a016
+
+#EXTINF:-1 tvg-id="Рен ТВ Int." tvg-name="Рен ТВ Int." group-title="Общие" audio-track="rus",Рен ТВ Int.
+http://178.134.1.158:8081/RENTV/index.m3u8
 
 #EXTINF:-1 tvg-id="rossia1" tvg-name="Россия 1" tvg-logo="https://abc.doas.top/picons/rossia1.png" group-title="Общие" audio-track="rus",Россия 1
-https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
-
-#EXTINF:-1 tvg-id="rossia1" tvg-name="Россия 1 (Архив)" tvg-logo="https://abc.doas.top/picons/rossia1.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия 1 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
+http://109.207.243.18/2/index.m3u8
 
 #EXTINF:-1 tvg-id="rossia1-pl9" tvg-name="Россия 1 +9 (Архив)" tvg-logo="https://abc.doas.top/picons/rossia1-pl9.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия 1 +9 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_ROSSIA1/variant.m3u8
 
+#EXTINF:-1 tvg-id="rossia1" tvg-name="Россия 1 HD" tvg-logo="https://abc.doas.top/picons/rossia1.png" group-title="Общие" audio-track="rus",Россия 1 HD
+https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
+
+#EXTINF:-1 tvg-id="simfer24" tvg-name="Симферополь 24" tvg-logo="https://abc.doas.top/picons/simfer24.png" group-title="Общие",Симферополь 24
+http://tv.ttk.mx:9180
+
 #EXTINF:-1 tvg-id="tvcentr" tvg-name="ТВ Центр" tvg-logo="https://abc.doas.top/picons/tvcentr.png" group-title="Общие" audio-track="rus",ТВ Центр
 http://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
-
-#EXTINF:-1 tvg-id="tvcentr" tvg-name="ТВ Центр (Архив)" tvg-logo="https://abc.doas.top/picons/tvcentr.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТВ Центр (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
 
 #EXTINF:-1 tvg-id="tvcentr-pl7" tvg-name="ТВ Центр +7 (Архив)" tvg-logo="https://abc.doas.top/picons/tvcentr-pl7.png" group-title="Общие" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТВ Центр +7 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_7/variant.m3u8
 
-#EXTINF:-1 tvg-id="ТНВ Планета" tvg-name="ТНВ Планета" group-title="Общие" audio-track="rus",ТНВ Планета
-http://origin5.mediacdn.ru/live/tnvplaneta/index.m3u8
+#EXTINF:-1 tvg-id="ТНВ Планета" tvg-name="ТНВ Планета" group-title="Общие",ТНВ Планета
+http://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
 
-#EXTINF:-1 tvg-id="sony-turbo" tvg-name=".Black" tvg-logo="https://abc.doas.top/picons/sony-turbo.png" group-title="Кино и сериалы" audio-track="rus",.Black
+#EXTINF:-1 tvg-id="sony-turbo" tvg-name=".Black" tvg-logo="https://abc.doas.top/picons/sony-turbo.png" group-title="Кино и сериалы",.Black
 http://85.117.61.84/black/index.m3u8
 
 #EXTINF:-1 tvg-id="sony-tv" tvg-name=".Red" tvg-logo="https://abc.doas.top/picons/sony-tv.png" group-title="Кино и сериалы" audio-track="rus",.Red
 http://176.100.46.245:90/red/index.m3u8
 
-#EXTINF:-1 tvg-id="sony-scifi" tvg-name=".Sci-Fi" tvg-logo="https://abc.doas.top/picons/sony-scifi.png" group-title="Кино и сериалы" audio-track="rus",.Sci-Fi
-http://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
+#EXTINF:-1 tvg-id="sony-tv" tvg-name=".Red HD" tvg-logo="https://abc.doas.top/picons/sony-tv.png" group-title="Кино и сериалы" audio-track="rus",.Red HD
+http://178.134.1.158:8081/red/index.m3u8
 
-#EXTINF:-1 tvg-id="amedia2" tvg-name="Amedia 2" tvg-logo="https://abc.doas.top/picons/amedia2.png" group-title="Кино и сериалы" audio-track="rus",Amedia 2
+#EXTINF:-1 tvg-id="sony-scifi" tvg-name=".Sci-Fi" tvg-logo="https://abc.doas.top/picons/sony-scifi.png" group-title="Кино и сериалы",.Sci-Fi
+https://cdn.rostelekom-cdn.sbs/live/jhNUd7oCZt-Tv2N2.m3u8
+
+#EXTINF:-1 tvg-id="amedia1" tvg-name="Amedia 1" tvg-logo="https://abc.doas.top/picons/amedia1.png" group-title="Кино и сериалы" audio-track="rus",Amedia 1
+http://85.117.61.84/amedia1/index.m3u8
+
+#EXTINF:-1 tvg-id="amedia2" tvg-name="Amedia 2" tvg-logo="https://abc.doas.top/picons/amedia2.png" group-title="Кино и сериалы",Amedia 2
 http://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
 
+#EXTINF:-1 tvg-id="amedia2" tvg-name="Amedia 2 HD" tvg-logo="https://abc.doas.top/picons/amedia2.png" group-title="Кино и сериалы",Amedia 2 HD
+http://tv.ttk.mx:9156
+
 #EXTINF:-1 tvg-id="amedia-hit" tvg-name="Amedia Hit" tvg-logo="https://abc.doas.top/picons/amedia-hit.png" group-title="Кино и сериалы" audio-track="rus",Amedia Hit
-http://85.117.61.97:8000/play/a015/index.m3u8
+https://cdn.rostelekom-cdn.sbs/live/BoiTLpHwll-Qpfat.m3u8
 
 #EXTINF:-1 tvg-id="amedia-hit" tvg-name="Amedia Hit HD" tvg-logo="https://abc.doas.top/picons/amedia-hit.png" group-title="Кино и сериалы" audio-track="rus",Amedia Hit HD
 http://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+
+#EXTINF:-1 tvg-id="amedia-premium" tvg-name="Amedia Premium" tvg-logo="https://abc.doas.top/picons/amedia-premium.png" group-title="Кино и сериалы" audio-track="rus",Amedia Premium
+http://85.117.61.97:8000/play/a013/index.m3u8
+
+#EXTINF:-1 tvg-id="amedia-premium" tvg-name="Amedia Premium HD" tvg-logo="https://abc.doas.top/picons/amedia-premium.png" group-title="Кино и сериалы" audio-track="rus",Amedia Premium HD
+http://178.217.49.14:6001/play/113/index.m3u8
 
 #EXTINF:-1 tvg-id="bollywood-hd" tvg-name="Bollywood" tvg-logo="https://abc.doas.top/picons/bollywood-hd.png" group-title="Кино и сериалы" audio-track="rus",Bollywood
 https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
@@ -172,25 +160,88 @@ https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 tvg-id="Cinema" tvg-name="Cinema" tvg-logo="https://abc.doas.top/picons/cinema.png" group-title="Кино и сериалы" audio-track="rus",Cinema
 http://85.117.61.97:8000/play/a01a/index.m3u8
 
-#EXTINF:-1 tvg-id="7901" tvg-name="DetectiveJam HD" tvg-logo="http://epg.one/img2/7901.png" group-title="Кино и сериалы" audio-track="rus",DetectiveJam HD
+#EXTINF:-1 tvg-id="detectivejam" tvg-name="DetectiveJam HD" tvg-logo="https://abc.doas.top/picons/detectivejam.png" group-title="Кино и сериалы" audio-track="rus",DetectiveJam HD
 http://88.218.242.237:8001/DetectiveJam_HD
 
 #EXTINF:-1 tvg-id="epik-drama" tvg-name="Epic Drama" tvg-logo="https://abc.doas.top/picons/epik-drama.png" group-title="Кино и сериалы" audio-track="rus",Epic Drama
 http://195.189.60.253/118/index.m3u8
 
-#EXTINF:-1 tvg-id="9069" tvg-name="Scream HD" tvg-logo="http://epg.one/img2/9069.png" group-title="Кино и сериалы" audio-track="rus",Scream HD
-http://88.218.242.237:8001/Scream_HD
+#EXTINF:-1 tvg-id="fanhd" tvg-name="FAN" tvg-logo="https://abc.doas.top/picons/fanhd.png" group-title="Кино и сериалы",FAN
+http://176.113.48.221:8986/141
+
+#EXTINF:-1 tvg-id="fanhd" tvg-name="FAN HD" tvg-logo="https://abc.doas.top/picons/fanhd.png" group-title="Кино и сериалы",FAN HD
+https://cdn.rostelekom-cdn.sbs/live/jIl9xTIhstzERd7l.m3u8
+
+#EXTINF:-1 tvg-id="FilmBox" tvg-name="FilmBox" group-title="Кино и сериалы",FilmBox
+http://185.249.173.133:3333/play/a08s/index.m3u8
+
+#EXTINF:-1 tvg-id="fox" tvg-name="FX HD" tvg-logo="https://abc.doas.top/picons/fox.png" group-title="Кино и сериалы",FX HD
+https://cdn.rostelekom-cdn.sbs/live/BXCaLAmtfxYisuO4.m3u8
+
+#EXTINF:-1 tvg-id="Hollywood" tvg-name="Hollywood" tvg-logo="https://abc.doas.top/picons/hollywood.png" group-title="Кино и сериалы",Hollywood
+http://176.113.48.221:8986/94
+
+#EXTINF:-1 tvg-id="shot-tv" tvg-name="Shot TV" tvg-logo="https://abc.doas.top/picons/shot-tv.png" group-title="Кино и сериалы" audio-track="rus",Shot TV
+http://178.134.1.158:8081/shottv/index.m3u8
+
+#EXTINF:-1 tvg-id="shot-tv" tvg-name="Shot TV HD" tvg-logo="https://abc.doas.top/picons/shot-tv.png" group-title="Кино и сериалы" audio-track="rus",Shot TV HD
+https://cdn.rostelekom-cdn.sbs/live/EGKh6uzLxU_a9R22.m3u8
+
+#EXTINF:-1 tvg-id="Star Cinema" tvg-name="Star Cinema" group-title="Кино и сериалы" audio-track="rus",Star Cinema
+https://edge-fast.evrideo.tv/4e160454-ffee-4efc-beb6-a141b0343f51_0_HLS/manifest.m3u8
+
+#EXTINF:-1 tvg-id="Star Family" tvg-name="Star Family" group-title="Кино и сериалы",Star Family
+http://185.249.173.133:3333/play/a0a8/index.m3u8
+
+#EXTINF:-1 tvg-id="Timeless Dizi" tvg-name="Timeless Dizi" group-title="Кино и сериалы",Timeless Dizi
+http://tv.ttk.mx:9189
+
+#EXTINF:-1 tvg-id="tv1000" tvg-name="viju TV1000" tvg-logo="https://abc.doas.top/picons/tv1000.png" group-title="Кино и сериалы",viju TV1000
+http://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
+
+#EXTINF:-1 tvg-id="tv1000-action" tvg-name="viju TV1000 action" tvg-logo="https://abc.doas.top/picons/tv1000-action.png" group-title="Кино и сериалы" audio-track="rus",viju TV1000 action
+http://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+
+#EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-name="viju TV1000 русское" tvg-logo="https://abc.doas.top/picons/tv1000-russkoe-kino.png" group-title="Кино и сериалы",viju TV1000 русское
+http://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+
+#EXTINF:-1 tvg-id="vip-comedy" tvg-name="viju+ Comedy" tvg-logo="https://abc.doas.top/picons/vip-comedy.png" group-title="Кино и сериалы" audio-track="rus",viju+ Comedy
+https://stream2.somon.tv/vipcomedy/index.m3u8
 
 #EXTINF:-1 tvg-id="vip-comedy" tvg-name="viju+ Comedy HD" tvg-logo="https://abc.doas.top/picons/vip-comedy.png" group-title="Кино и сериалы" audio-track="rus",viju+ Comedy HD
 http://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
 
+#EXTINF:-1 tvg-id="vip-megahit" tvg-name="viju+ Megahit" tvg-logo="https://abc.doas.top/picons/vip-megahit.png" group-title="Кино и сериалы" audio-track="rus",viju+ Megahit
+http://185.249.173.133:3333/play/a0ao/index.m3u8
+
 #EXTINF:-1 tvg-id="vip-megahit" tvg-name="viju+ Megahit HD" tvg-logo="https://abc.doas.top/picons/vip-megahit.png" group-title="Кино и сериалы" audio-track="rus",viju+ Megahit HD
 http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 
-#EXTINF:-1 tvg-id="vip-premiere" tvg-name="viju+ Premiere HD" tvg-logo="https://abc.doas.top/picons/vip-premiere.png" group-title="Кино и сериалы" audio-track="rus",viju+ Premiere HD
+#EXTINF:-1 tvg-id="vip-premiere" tvg-name="viju+ Premiere" tvg-logo="https://abc.doas.top/picons/vip-premiere.png" group-title="Кино и сериалы" audio-track="rus",viju+ Premiere
 http://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
 
-#EXTINF:-1 tvg-id="dorama" tvg-name="Дорама" tvg-logo="https://abc.doas.top/picons/dorama.png" group-title="Кино и сериалы" audio-track="rus",Дорама
+#EXTINF:-1 tvg-id="vip-premiere" tvg-name="viju+ Premiere HD" tvg-logo="https://abc.doas.top/picons/vip-premiere.png" group-title="Кино и сериалы" audio-track="rus",viju+ Premiere HD
+http://185.249.173.133:3333/play/a071/index.m3u8
+
+#EXTINF:-1 tvg-id="vip-serial" tvg-name="viju+ Serial" tvg-logo="https://abc.doas.top/picons/vip-serial.png" group-title="Кино и сериалы" audio-track="rus",viju+ Serial
+http://185.249.173.133:3333/play/a07c/index.m3u8
+
+#EXTINF:-1 tvg-id="vip-serial" tvg-name="viju+ Serial HD" tvg-logo="https://abc.doas.top/picons/vip-serial.png" group-title="Кино и сериалы" audio-track="rus",viju+ Serial HD
+http://176.113.48.221:8986/68
+
+#EXTINF:-1 tvg-id="blokbaster" tvg-name="Блокбастер HD" tvg-logo="https://abc.doas.top/picons/blokbaster.png" group-title="Кино и сериалы",Блокбастер HD
+https://cdn.rostelekom-cdn.sbs/live/EXf8df8Ays2quV44.m3u8
+
+#EXTINF:-1 tvg-id="Видеокассета HD" tvg-name="Видеокассета HD" group-title="Кино и сериалы",Видеокассета HD
+http://hls.goodgame.ru/hls/176975.m3u8
+
+#EXTINF:-1 tvg-id="domkino" tvg-name="Дом кино" tvg-logo="https://abc.doas.top/picons/domkino.png" group-title="Кино и сериалы",Дом кино
+http://185.121.1.163:8083/DomKino/index.m3u8
+
+#EXTINF:-1 tvg-id="domkino-premium" tvg-name="Дом кино Премиум HD" tvg-logo="https://abc.doas.top/picons/domkino-premium.png" group-title="Кино и сериалы" audio-track="rus",Дом кино Премиум HD
+http://tv.ttk.mx:9084
+
+#EXTINF:-1 tvg-id="dorama" tvg-name="Дорама" tvg-logo="https://abc.doas.top/picons/dorama.png" group-title="Кино и сериалы",Дорама
 http://109.248.236.51/dorama/video.m3u8
 
 #EXTINF:-1 tvg-id="evrokino" tvg-name="Еврокино" tvg-logo="https://abc.doas.top/picons/evrokino.png" group-title="Кино и сериалы" audio-track="rus",Еврокино
@@ -199,22 +250,58 @@ http://178.134.1.158:8081/eurokino/index.m3u8
 #EXTINF:-1 tvg-id="evrokino" tvg-name="Еврокино HD" tvg-logo="https://abc.doas.top/picons/evrokino.png" group-title="Кино и сериалы" audio-track="rus",Еврокино HD
 http://85.117.61.97:8000/play/a017/index.m3u8
 
-#EXTINF:-1 tvg-id="indiyskoe-kino" tvg-name="Индийское кино" tvg-logo="https://abc.doas.top/picons/indiyskoe-kino.png" group-title="Кино и сериалы" audio-track="rus",Индийское кино
-http://188.113.190.12/329/mono.m3u8
+#EXTINF:-1 tvg-id="illuzion-plus" tvg-name="Иллюзион+" tvg-logo="https://abc.doas.top/picons/illuzion-plus.png" group-title="Кино и сериалы" audio-track="rus",Иллюзион+
+http://176.113.48.221:8986/73
+
+#EXTINF:-1 tvg-id="indiyskoe-kino" tvg-name="Индийское кино" tvg-logo="https://abc.doas.top/picons/indiyskoe-kino.png" group-title="Кино и сериалы",Индийское кино
+http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
+
+#EXTINF:-1 tvg-id="zee-tv" tvg-name="Индия" tvg-logo="https://abc.doas.top/picons/zee-tv.png" group-title="Кино и сериалы" audio-track="rus",Индия
+https://cdn.rostelekom-cdn.sbs/live/rLHeBq1GJuWriv-I.m3u8
+
+#EXTINF:-1 tvg-id="kineko" tvg-name="Кинеко" tvg-logo="https://abc.doas.top/picons/kineko.png" group-title="Кино и сериалы" audio-track="rus",Кинеко
+http://185.121.1.163:8083/Kineko/index.m3u8
+
+#EXTINF:-1 tvg-id="Кино 1 Int." tvg-name="Кино 1 Int." group-title="Кино и сериалы",Кино 1 Int.
+http://195.209.212.23:8081/hls/Kino_1_int/playlist.m3u8
+
+#EXTINF:-1 tvg-id="kino-tv" tvg-name="Кино ТВ" tvg-logo="https://abc.doas.top/picons/kino-tv.png" group-title="Кино и сериалы" audio-track="rus",Кино ТВ
+http://185.121.1.163:8083/KinoTV/index.m3u8
+
+#EXTINF:-1 tvg-id="kino-tv" tvg-name="Кино ТВ HD" tvg-logo="https://abc.doas.top/picons/kino-tv.png" group-title="Кино и сериалы" audio-track="rus",Кино ТВ HD
+http://tv.ttk.mx:9113
 
 #EXTINF:-1 tvg-id="kinokomedia" tvg-name="Кинокомедия" tvg-logo="https://abc.doas.top/picons/kinokomedia.png" group-title="Кино и сериалы" audio-track="rus",Кинокомедия
 https://flussonic.mkpnet.ru/tv-937f4570528e773b/video.m3u8
 
 #EXTINF:-1 tvg-id="kinosat" tvg-name="Киноман" tvg-logo="https://abc.doas.top/picons/kinosat.png" group-title="Кино и сериалы" audio-track="rus",Киноман
-http://185.121.1.163:8083/Kinoman/index.m3u8
+http://88.218.242.237:8001/kinoman
+
+#EXTINF:-1 tvg-id="kinosat" tvg-name="Киноман HD" tvg-logo="https://abc.doas.top/picons/kinosat.png" group-title="Кино и сериалы" audio-track="rus",Киноман HD
+https://hls-stream.tvigle.ru/kinoman_hd/lvl0/index.m3u8
 
 #EXTINF:-1 tvg-id="КиноМеню HD" tvg-name="КиноМеню HD" group-title="Кино и сериалы" audio-track="rus",КиноМеню HD
 http://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 
-#EXTINF:-1 tvg-id="kinopremiera-hd" tvg-name="Кинопремьера HD" tvg-logo="https://abc.doas.top/picons/kinopremiera-hd.png" group-title="Кино и сериалы" audio-track="rus",Кинопремьера HD
-http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:-1 tvg-id="kinomiks" tvg-name="Киномикс" tvg-logo="https://abc.doas.top/picons/kinomiks.png" group-title="Кино и сериалы",Киномикс
+http://185.121.1.163:8083/Kinomiks/index.m3u8
 
-#EXTINF:-1 tvg-id="kinosezon" tvg-name="КиноСезон HD" tvg-logo="https://abc.doas.top/picons/kinosezon.png" group-title="Кино и сериалы" audio-track="rus",КиноСезон HD
+#EXTINF:-1 tvg-id="kinopokaz" tvg-name="Кинопоказ" tvg-logo="https://abc.doas.top/picons/kinopokaz.png" group-title="Кино и сериалы" audio-track="rus",Кинопоказ
+http://tv.ttk.mx:9150
+
+#EXTINF:-1 tvg-id="kinopremiera-hd" tvg-name="Кинопремьера" tvg-logo="https://abc.doas.top/picons/kinopremiera-hd.png" group-title="Кино и сериалы" audio-track="rus",Кинопремьера
+https://flussonic.mkpnet.ru/tv-9ce3a8f02ef8b592/video.m3u8
+
+#EXTINF:-1 tvg-id="kinopremiera-hd" tvg-name="Кинопремьера HD" tvg-logo="https://abc.doas.top/picons/kinopremiera-hd.png" group-title="Кино и сериалы" audio-track="rus",Кинопремьера HD
+http://tv.ttk.mx:9162
+
+#EXTINF:-1 tvg-id="kinosvidanie" tvg-name="Киносвидание" tvg-logo="https://abc.doas.top/picons/kinosvidanie.png" group-title="Кино и сериалы",Киносвидание
+https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
+
+#EXTINF:-1 tvg-id="kinosezon" tvg-name="КиноСезон" tvg-logo="https://abc.doas.top/picons/kinosezon.png" group-title="Кино и сериалы",КиноСезон
+https://stitch.teletarget.ru/limehd/movieseason/index.m3u8
+
+#EXTINF:-1 tvg-id="kinosezon" tvg-name="КиноСезон HD" tvg-logo="https://abc.doas.top/picons/kinosezon.png" group-title="Кино и сериалы",КиноСезон HD
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 
 #EXTINF:-1 tvg-id="kinosemiya" tvg-name="Киносемья" tvg-logo="https://abc.doas.top/picons/kinosemiya.png" group-title="Кино и сериалы" audio-track="rus",Киносемья
@@ -224,7 +311,10 @@ https://flussonic.mkpnet.ru/tv-6ce856c1beb9ee89/video.m3u8
 http://185.121.1.163:8083/Kinosemya/index.m3u8
 
 #EXTINF:-1 tvg-id="kinoseria" tvg-name="Киносерия" tvg-logo="https://abc.doas.top/picons/kinoseria.png" group-title="Кино и сериалы" audio-track="rus",Киносерия
-https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+https://flussonic.mkpnet.ru/tv-0d68bd6ff79ee87d/video.m3u8
+
+#EXTINF:-1 tvg-id="kinouzhas" tvg-name="Киноужас" tvg-logo="https://abc.doas.top/picons/kinouzhas.png" group-title="Кино и сериалы" audio-track="rus",Киноужас
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
 
 #EXTINF:-1 tvg-id="kinoxit" tvg-name="Кинохит" tvg-logo="https://abc.doas.top/picons/kinoxit.png" group-title="Кино и сериалы" audio-track="rus",Кинохит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
@@ -232,184 +322,332 @@ https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 tvg-id="klassika-kino" tvg-name="Классика кино" tvg-logo="https://abc.doas.top/picons/klassika-kino.png" group-title="Кино и сериалы" audio-track="rus",Классика кино
 http://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
 
+#EXTINF:-1 tvg-id="russkaya-komedia" tvg-name="Комедия" tvg-logo="https://abc.doas.top/picons/russkaya-komedia.png" group-title="Кино и сериалы",Комедия
+http://tv.ttk.mx:9050
+
+#EXTINF:-1 tvg-id="lubimoe-kino" tvg-name="Любимое кино" tvg-logo="https://abc.doas.top/picons/lubimoe-kino.png" group-title="Кино и сериалы" audio-track="rus",Любимое кино
+http://176.113.48.221:8986/129
+
 #EXTINF:-1 tvg-id="mir-seriala" tvg-name="Мир сериала" tvg-logo="https://abc.doas.top/picons/mir-seriala.png" group-title="Кино и сериалы" audio-track="rus",Мир сериала
 http://85.117.61.84/mirseriala/index.m3u8
 
-#EXTINF:-1 tvg-id="mosfilm" tvg-name="Мосфильм. Золотая коллекция" tvg-logo="https://abc.doas.top/picons/mosfilm.png" group-title="Кино и сериалы" audio-track="rus",Мосфильм. Золотая коллекция
-http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 tvg-id="mosfilm" tvg-name="Мосфильм. Золотая коллекция" tvg-logo="https://abc.doas.top/picons/mosfilm.png" group-title="Кино и сериалы",Мосфильм. Золотая коллекция
+http://178.134.1.158:8081/mosfilm/index.m3u8
 
 #EXTINF:-1 tvg-id="muzhskoe-kino" tvg-name="Мужское кино" tvg-logo="https://abc.doas.top/picons/muzhskoe-kino.png" group-title="Кино и сериалы" audio-track="rus",Мужское кино
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 
-#EXTINF:-1 tvg-id="nst" tvg-name="НСТ" tvg-logo="https://abc.doas.top/picons/nst.png" group-title="Кино и сериалы" audio-track="rus",НСТ
-http://85.117.61.97:8000/play/a019/index.m3u8
+#EXTINF:-1 tvg-id="muzhskoe-kino" tvg-name="Мужское кино HD" tvg-logo="https://abc.doas.top/picons/muzhskoe-kino.png" group-title="Кино и сериалы" audio-track="rus",Мужское кино HD
+http://176.113.48.221:8986/136
+
+#EXTINF:-1 tvg-id="nashe-novoe-kino" tvg-name="Наше новое кино" tvg-logo="https://abc.doas.top/picons/nashe-novoe-kino.png" group-title="Кино и сериалы",Наше новое кино
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+
+#EXTINF:-1 tvg-id="nst" tvg-name="НСТ" tvg-logo="https://abc.doas.top/picons/nst.png" group-title="Кино и сериалы",НСТ
+http://vod.tuva.ru/nst/index.m3u8
 
 #EXTINF:-1 tvg-id="НТВ-Сериал" tvg-name="НТВ-Сериал" group-title="Кино и сериалы" audio-track="rus",НТВ-Сериал
 http://cdn.ntv.ru/th_serial/mono.m3u8
 
 #EXTINF:-1 tvg-id="НТВ-Хит" tvg-name="НТВ-Хит" group-title="Кино и сериалы" audio-track="rus",НТВ-Хит
-http://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
+http://178.134.1.158:8081/ntvhit/index.m3u8
 
-#EXTINF:-1 tvg-id="russky-detektiv" tvg-name="Русский детектив" tvg-logo="https://abc.doas.top/picons/russky-detektiv.png" group-title="Кино и сериалы" audio-track="rus",Русский детектив
-https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+#EXTINF:-1 tvg-id="ostrosiuzhetnoe-hd" tvg-name="Остросюжетное HD" tvg-logo="https://abc.doas.top/picons/ostrosiuzhetnoe-hd.png" group-title="Кино и сериалы",Остросюжетное HD
+https://cdn.rostelekom-cdn.sbs/live/Uqs0VMNbBF9Lustw.m3u8
+
+#EXTINF:-1 tvg-id="premialnoe-hd" tvg-name="Премиальное HD" tvg-logo="https://abc.doas.top/picons/premialnoe-hd.png" group-title="Кино и сериалы",Премиальное HD
+https://cdn.rostelekom-cdn.sbs/live/uAxr1aJ8BUhRi1yt.m3u8
+
+#EXTINF:-1 tvg-id="retro-tv" tvg-name="Ретро" tvg-logo="https://abc.doas.top/picons/retro-tv.png" group-title="Кино и сериалы" audio-track="rus",Ретро
+http://178.217.49.14:6001/play/56/index.m3u8
+
+#EXTINF:-1 tvg-id="rodnoe-kino" tvg-name="Родное кино" tvg-logo="https://abc.doas.top/picons/rodnoe-kino.png" group-title="Кино и сериалы",Родное кино
+https://flussonic.mkpnet.ru/tv-a25657d7773c0f12/video.m3u8
+
+#EXTINF:-1 tvg-id="russky-bestseller" tvg-name="Русский бестселлер" tvg-logo="https://abc.doas.top/picons/russky-bestseller.png" group-title="Кино и сериалы" audio-track="rus",Русский бестселлер
+http://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
+
+#EXTINF:-1 tvg-id="russky-detektiv" tvg-name="Русский детектив" tvg-logo="https://abc.doas.top/picons/russky-detektiv.png" group-title="Кино и сериалы",Русский детектив
+http://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+
+#EXTINF:-1 tvg-id="russky-illuzion" tvg-name="Русский иллюзион" tvg-logo="https://abc.doas.top/picons/russky-illuzion.png" group-title="Кино и сериалы" audio-track="rus",Русский иллюзион
+http://tv.ttk.mx:9027
+
+#EXTINF:-1 tvg-id="russky-roman" tvg-name="Русский роман" tvg-logo="https://abc.doas.top/picons/russky-roman.png" group-title="Кино и сериалы" audio-track="rus",Русский роман
+http://85.117.61.84/rusroman/index.m3u8
+
+#EXTINF:-1 tvg-id="russky-roman" tvg-name="Русский роман HD" tvg-logo="https://abc.doas.top/picons/russky-roman.png" group-title="Кино и сериалы" audio-track="rus",Русский роман HD
+http://tv.ttk.mx:9085
 
 #EXTINF:-1 tvg-id="sovkino" tvg-name="Советское кино" tvg-logo="https://abc.doas.top/picons/sovkino.png" group-title="Кино и сериалы" audio-track="rus",Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 
-#EXTINF:-1 tvg-id="ТВ21" tvg-name="ТВ21" group-title="Кино и сериалы" audio-track="rus",ТВ21
+#EXTINF:-1 tvg-id="ТВ21" tvg-name="ТВ21" group-title="Кино и сериалы",ТВ21
 http://178.134.1.158:8081/TVXXI/index.m3u8
 
-#EXTINF:-1 tvg-id="baby-time" tvg-name="Baby Time" tvg-logo="https://abc.doas.top/picons/baby-time.png" group-title="Детские" audio-track="rus",Baby Time
+#EXTINF:-1 tvg-id="2404" tvg-name="Феникс Плюс Кино HD" tvg-logo="http://epg.one/img2/2404.png" group-title="Кино и сериалы",Феникс Плюс Кино HD
+http://88.218.242.237:8001/feniks_plus_kino_HD
+
+#EXTINF:-1 tvg-id="khit" tvg-name="Хит" tvg-logo="https://abc.doas.top/picons/khit.png" group-title="Кино и сериалы",Хит
+http://176.113.48.221:8986/54
+
+#EXTINF:-1 tvg-id="khit-hd" tvg-name="Хит HD" tvg-logo="https://abc.doas.top/picons/khit-hd.png" group-title="Кино и сериалы",Хит HD
+https://cdn.rostelekom-cdn.sbs/live/LYA0VNZSTJ5kPNbY.m3u8
+
+#EXTINF:-1 tvg-id="shokiruyushchee-hd" tvg-name="Шокирующее HD" tvg-logo="https://abc.doas.top/picons/shokiruyushchee-hd.png" group-title="Кино и сериалы",Шокирующее HD
+https://cdn.rostelekom-cdn.sbs/live/xFIkHiO8SMRnPXMd.m3u8
+
+#EXTINF:-1 tvg-id="Ani" tvg-name="Ani" tvg-logo="https://abc.doas.top/picons/ani.png" group-title="Детские" audio-track="rus",Ani
+http://tv.ttk.mx:9049
+
+#EXTINF:-1 tvg-id="baby-time" tvg-name="Baby Time" tvg-logo="https://abc.doas.top/picons/baby-time.png" group-title="Детские",Baby Time
 http://178.134.1.158:8081/babytime/index.m3u8
 
-#EXTINF:-1 tvg-id="cartoon-classics" tvg-name="Cartoon Classics" tvg-logo="https://abc.doas.top/picons/cartoon-classics.png" group-title="Детские" audio-track="rus",Cartoon Classics
-http://88.218.242.237:8001/Cartoon_Classics
+#EXTINF:-1 tvg-id="cartoon-classics" tvg-name="Cartoon Classics" tvg-logo="https://abc.doas.top/picons/cartoon-classics.png" group-title="Детские",Cartoon Classics
+http://176.113.48.221:8986/142
 
-#EXTINF:-1 tvg-id="CHD TV HD" tvg-name="CHD TV HD" group-title="Детские" audio-track="rus",CHD TV HD
-http://194.26.229.213/souzmultfilm/index.m3u8
+#EXTINF:-1 tvg-id="cartoon-network" tvg-name="Cartoon Network" tvg-logo="https://abc.doas.top/picons/cartoon-network.png" group-title="Детские" audio-track="rus",Cartoon Network
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+
+#EXTINF:-1 tvg-id="da-vinci" tvg-name="Da Vinci" tvg-logo="https://abc.doas.top/picons/da-vinci.png" group-title="Детские",Da Vinci
+http://tv.ttk.mx:9188
 
 #EXTINF:-1 tvg-id="gulli-girl" tvg-name="Gulli Girl" tvg-logo="https://abc.doas.top/picons/gulli-girl.png" group-title="Детские" audio-track="rus",Gulli Girl
 https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
 
+#EXTINF:-1 tvg-id="JimJam" tvg-name="JimJam" tvg-logo="https://abc.doas.top/picons/jimjam.png" group-title="Детские",JimJam
+https://cdn.rostelekom-cdn.sbs/live/7jijKPAtuYW54Div.m3u8
+
+#EXTINF:-1 tvg-id="nickelodeon-ru" tvg-name="Nickelodeon HD" tvg-logo="https://abc.doas.top/picons/nickelodeon-ru.png" group-title="Детские",Nickelodeon HD
+https://cdn.rostelekom-cdn.sbs/live/Qj5YznGVtqopcj-m.m3u8
+
+#EXTINF:-1 tvg-id="one" tvg-name="One" group-title="Детские",One
+http://flu.oneitv.cfd:8080/one/index.m3u8
+
+#EXTINF:-1 tvg-id="one2" tvg-name="One +2" group-title="Детские",One +2
+http://flu.oneitv.cfd:8080/one2/index.m3u8
+
+#EXTINF:-1 tvg-id="one4" tvg-name="One +4" group-title="Детские",One +4
+http://flu.oneitv.cfd:8080/one4/index.m3u8
+
+#EXTINF:-1 tvg-id="one7" tvg-name="One +7" group-title="Детские",One +7
+http://flu.oneitv.cfd:8080/one7/index.m3u8
+
+#EXTINF:-1 tvg-id="sumiko" tvg-name="Sumiko HD" tvg-logo="https://abc.doas.top/picons/sumiko.png" group-title="Детские",Sumiko HD
+https://hls-stream.tvigle.ru/sumiko/lvl0/index.m3u8
+
 #EXTINF:-1 tvg-id="TiJi" tvg-name="TiJi" tvg-logo="https://abc.doas.top/picons/tiji.png" group-title="Детские" audio-track="rus",TiJi
 http://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8
+
+#EXTINF:-1 tvg-id="v-gostiax-u-skazki" tvg-name="В гостях у сказки" tvg-logo="https://abc.doas.top/picons/v-gostiax-u-skazki.png" group-title="Детские",В гостях у сказки
+https://cdn.rostelekom-cdn.sbs/live/mWtu_6o0L9w-UDBR.m3u8
+
+#EXTINF:-1 tvg-id="detsky-mir" tvg-name="Детский мир" tvg-logo="https://abc.doas.top/picons/detsky-mir.png" group-title="Детские" audio-track="rus",Детский мир
+http://tv.ttk.mx:9063
+
+#EXTINF:-1 tvg-id="detkinoint-tviksel" tvg-name="Детское кино Int." tvg-logo="https://abc.doas.top/picons/detkinoint-tviksel.png" group-title="Детские",Детское кино Int.
+http://195.209.212.23:8081/hls/Detskoe_Kino_int/playlist.m3u8
+
+#EXTINF:-1 tvg-id="karusel" tvg-name="Карусель" tvg-logo="https://abc.doas.top/picons/karusel.png" group-title="Детские",Карусель
+http://31.131.141.195:8000/play/1080/index.m3u8
 
 #EXTINF:-1 tvg-id="karusel" tvg-name="Карусель (Архив)" tvg-logo="https://abc.doas.top/picons/karusel.png" group-title="Детские" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Карусель (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
 
-#EXTINF:-1 tvg-id="karusel-pl7" tvg-name="Карусель +7 (Архив)" tvg-logo="https://abc.doas.top/picons/karusel-pl7.png" group-title="Детские" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Карусель +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_7/variant.m3u8
+#EXTINF:-1 tvg-id="karusel" tvg-name="Карусель HD" tvg-logo="https://abc.doas.top/picons/karusel.png" group-title="Детские",Карусель HD
+https://cdn.rostelekom-cdn.sbs/live/PD1PY3eqhMmRX1Kr.m3u8
 
-#EXTINF:-1 tvg-id="mult" tvg-name="Мульт" tvg-logo="https://abc.doas.top/picons/mult.png" group-title="Детские" audio-track="rus",Мульт
-http://85.117.61.97:8000/play/a01r/index.m3u8
+#EXTINF:-1 tvg-id="mama" tvg-name="Мама" tvg-logo="https://abc.doas.top/picons/mama.png" group-title="Детские" audio-track="rus",Мама
+http://tv.ttk.mx:9055
+
+#EXTINF:-1 tvg-id="Мамонтенок" tvg-name="Мамонтенок" group-title="Детские",Мамонтенок
+https://venera.movify.tv/MamontRu/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="mult" tvg-name="Мульт" tvg-logo="https://abc.doas.top/picons/mult.png" group-title="Детские",Мульт
+http://timeshift.arpinet.am/420/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="mult" tvg-name="Мульт HD" tvg-logo="https://abc.doas.top/picons/mult.png" group-title="Детские",Мульт HD
+http://tv.ttk.mx:9086
 
 #EXTINF:-1 tvg-id="multimania" tvg-name="Мультиландия" tvg-logo="https://abc.doas.top/picons/multimania.png" group-title="Детские" audio-track="rus",Мультиландия
 http://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
 
-#EXTINF:-1 tvg-id="Мультимания" tvg-name="Мультимания" group-title="Детские" audio-track="rus",Мультимания
+#EXTINF:-1 tvg-id="Мультимания" tvg-name="Мультимания" group-title="Детские",Мультимания
 https://venera.movify.tv/Multimania_16_9/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="radost-moya" tvg-name="Радость моя" tvg-logo="https://abc.doas.top/picons/radost-moya.png" group-title="Детские" audio-track="rus",Радость моя
-https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
+#EXTINF:-1 tvg-id="multimuzyka" tvg-name="Мультимузыка" tvg-logo="https://abc.doas.top/picons/multimuzyka.png" group-title="Детские",Мультимузыка
+http://tv.ttk.mx:9045
 
-#EXTINF:-1 tvg-id="2442" tvg-name="Смайл ТВ" tvg-logo="http://epg.one/img2/2442.png" group-title="Детские" audio-track="rus",Смайл ТВ
+#EXTINF:-1 tvg-id="o_" tvg-name="О!" tvg-logo="https://abc.doas.top/picons/o_.png" group-title="Детские" audio-track="rus",О!
+http://tv.ttk.mx:9092
+
+#EXTINF:-1 tvg-id="radost-moya" tvg-name="Радость моя" tvg-logo="https://abc.doas.top/picons/radost-moya.png" group-title="Детские",Радость моя
+http://radm.mediacdn.ru/cdn/radost/playlist_sdlow.m3u8
+
+#EXTINF:-1 tvg-id="2442" tvg-name="Смайл ТВ" tvg-logo="http://epg.one/img2/2442.png" group-title="Детские",Смайл ТВ
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="sovmultf" tvg-name="Советские мультфильмы" tvg-logo="https://abc.doas.top/picons/sovmultf.png" group-title="Детские",Советские мультфильмы
+https://cdn.rostelekom-cdn.sbs/live/K4b7fCujUH112TrP.m3u8
 
 #EXTINF:-1 tvg-id="solnce" tvg-name="Солнце" tvg-logo="https://abc.doas.top/picons/solnce.png" group-title="Детские" audio-track="rus",Солнце
 http://tv.mediacdn.ru/live/solntse/playlist.m3u8
-
-#EXTINF:-1 tvg-id="solnce" tvg-name="Солнце (Архив)" tvg-logo="https://abc.doas.top/picons/solnce.png" group-title="Детские" catchup="append" catchup-days="7" catchup-source="?utcstart=${start}&utcend=${end}",Солнце (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
 
 #EXTINF:-1 tvg-id="solnce-pl7" tvg-name="Солнце +7 (Архив)" tvg-logo="https://abc.doas.top/picons/solnce-pl7.png" group-title="Детские" catchup="append" catchup-days="7" catchup-source="?utcstart=${start}&utcend=${end}",Солнце +7 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
 
-#EXTINF:-1 tvg-id="malysh" tvg-name="СуперГерои" tvg-logo="https://abc.doas.top/picons/malysh.png" group-title="Детские" audio-track="rus",СуперГерои
-http://flussonic.mkpnet.ru/tv-66968914d630446e/video.m3u8
+#EXTINF:-1 tvg-id="sts-kids-hd" tvg-name="СТС Kids" tvg-logo="https://abc.doas.top/picons/sts-kids-hd.png" group-title="Детские" audio-track="rus",СТС Kids
+http://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
 
-#EXTINF:-1 tvg-id="tamyr" tvg-name="Тамыр" tvg-logo="https://abc.doas.top/picons/tamyr.png" group-title="Детские" audio-track="rus",Тамыр
-https://bstonline.mediacdn.ru/cdn/tamyr/playlist.m3u8
+#EXTINF:-1 tvg-id="malysh" tvg-name="СуперГерои" tvg-logo="https://abc.doas.top/picons/malysh.png" group-title="Детские",СуперГерои
+https://cdn.rostelekom-cdn.sbs/live/oM8s87kVhrg8xAdp.m3u8
 
-#EXTINF:-1 tvg-id="tooku" tvg-name="Тооку HD" tvg-logo="https://abc.doas.top/picons/tooku.png" group-title="Детские" audio-track="rus",Тооку HD
-http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+#EXTINF:-1 tvg-id="Уникум" tvg-name="Уникум" group-title="Детские" audio-track="rus",Уникум
+http://tv.ttk.mx:9026
 
 #EXTINF:-1 tvg-id="afrobeats-uk" tvg-name="Afrobeats UK" tvg-logo="https://ntvampire.github.io/IPTV/logos/afrobeats-uk.png" group-title="Музыка",Afrobeats UK
 https://stream.ecable.tv/afrobeats/index.m3u8
 
-#EXTINF:-1 tvg-id="CHD Rock HD" tvg-name="CHD Rock HD" group-title="Музыка" audio-track="rus",CHD Rock HD
-http://194.26.229.213/chdtv_rock/index.m3u8
+#EXTINF:-1 tvg-id="2022" tvg-name="Bridge" tvg-logo="http://epg.one/img2/2022.png" group-title="Музыка",Bridge
+http://5.188.159.128:8070/bridgetv/index.m3u8
 
-#EXTINF:-1 tvg-id="CHD RU Rock HD" tvg-name="CHD RU Rock HD" group-title="Музыка" audio-track="rus",CHD RU Rock HD
-http://194.26.229.213/chdtv_ru_rock/index.m3u8
+#EXTINF:-1 tvg-id="Bridge Deluxe HD" tvg-name="Bridge Deluxe HD" group-title="Музыка",Bridge Deluxe HD
+http://5.188.159.128:8070/Bridge_TV_Deluxe/index.m3u8
+
+#EXTINF:-1 tvg-id="Bridge Rock" tvg-name="Bridge Rock" group-title="Музыка",Bridge Rock
+http://176.113.48.221:8986/147
+
+#EXTINF:-1 tvg-id="classic-music" tvg-name="Classic Music HD" tvg-logo="https://abc.doas.top/picons/classic-music.png" group-title="Музыка",Classic Music HD
+https://cdn.rostelekom-cdn.sbs/live/MbI6j4ly6MBpCb15.m3u8
+
+#EXTINF:-1 tvg-id="clubbing-tv" tvg-name="Clubbing TV" tvg-logo="https://abc.doas.top/picons/clubbing-tv.png" group-title="Музыка" audio-track="rus",Clubbing TV
+https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="clubbing-tv" tvg-name="Clubbing TV HD" tvg-logo="https://abc.doas.top/picons/clubbing-tv.png" group-title="Музыка" audio-track="rus",Clubbing TV HD
 http://46.151.151.250:9201
 
-#EXTINF:-1 tvg-id="Deluxe Music" tvg-name="Deluxe Music" group-title="Музыка" audio-track="rus",Deluxe Music
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 tvg-id="Deluxe Dance HD" tvg-name="Deluxe Dance HD" group-title="Музыка",Deluxe Dance HD
+https://d2hnivx8upksrk.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1q019khonuqjh/01efc271-2cc2-49ed-adfc-a8c5117f7d26/3.m3u8
+
+#EXTINF:-1 tvg-id="Deluxe Lounge" tvg-name="Deluxe Lounge" group-title="Музыка",Deluxe Lounge
+https://jmp2.uk/stvp-CHAJ0500413A
 
 #EXTINF:-1 tvg-id="Deluxe Rap" tvg-name="Deluxe Rap" group-title="Музыка" audio-track="rus",Deluxe Rap
 http://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
 
-#EXTINF:-1 tvg-id="kronehit" tvg-name="kronehit" group-title="Музыка" audio-track="rus",kronehit
+#EXTINF:-1 tvg-id="Kiss Kiss" tvg-name="Kiss Kiss" group-title="Музыка",Kiss Kiss
+https://58f12ffd2447a.streamlock.net/KKTV01/livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kiss Kiss HD" tvg-name="Kiss Kiss HD" group-title="Музыка",Kiss Kiss HD
+https://58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="kronehit" tvg-name="kronehit" group-title="Музыка",kronehit
 http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1628000.m3u8
 
-#EXTINF:-1 tvg-id="Radio M2O" tvg-name="Radio M2O" group-title="Музыка" audio-track="rus",Radio M2O
+#EXTINF:-1 tvg-id="mcm-top" tvg-name="MCM Top" tvg-logo="https://abc.doas.top/picons/mcm-top.png" group-title="Музыка",MCM Top
+https://cdn.rostelekom-cdn.sbs/live/AvKFoJlA66jO7iBf.m3u8
+
+#EXTINF:-1 tvg-id="MTV Live HD" tvg-name="MTV Live HD" group-title="Музыка",MTV Live HD
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+
+#EXTINF:-1 tvg-id="Radio M2O" tvg-name="Radio M2O" group-title="Музыка",Radio M2O
 http://streamcdnm5-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/index.m3u8
 
-#EXTINF:-1 tvg-id="ru-tv" tvg-name="RU.TV HD" tvg-logo="https://abc.doas.top/picons/ru-tv.png" group-title="Музыка" audio-track="rus",RU.TV HD
+#EXTINF:-1 tvg-id="ru-tv" tvg-name="RU.TV" tvg-logo="https://abc.doas.top/picons/ru-tv.png" group-title="Музыка" audio-track="rus",RU.TV
 http://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8
+
+#EXTINF:-1 tvg-id="ru-tv" tvg-name="RU.TV HD" tvg-logo="https://abc.doas.top/picons/ru-tv.png" group-title="Музыка" audio-track="rus",RU.TV HD
+http://185.121.1.163:8083/RuTV/index.m3u8
 
 #EXTINF:-1 tvg-id="trace-latina" tvg-name="Trace Latina" tvg-logo="https://ntvampire.github.io/IPTV/logos/trace-latina.png" group-title="Музыка",Trace Latina
 https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="trace-uk" tvg-name="Trace UK" tvg-logo="https://ntvampire.github.io/IPTV/logos/trace-uk.png" group-title="Музыка",Trace UK
-https://d2l4tng0wskzvn.cloudfront.net/Trace_GB.m3u8
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTHTTP:{"Referer": "https://trace.plus"}
+https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="trace-urban" tvg-name="Trace Urban" tvg-logo="https://ntvampire.github.io/IPTV/logos/trace-urban.png" group-title="Музыка",Trace Urban
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTHTTP:{"Referer": "https://trace.plus"}
 https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="trace-urban-australia" tvg-name="Trace Urban Australia" tvg-logo="https://ntvampire.github.io/IPTV/logos/trace-urban-australia.png" group-title="Музыка",Trace Urban Australia
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="trace-urban-france" tvg-name="Trace Urban France" tvg-logo="https://ntvampire.github.io/IPTV/logos/trace-urban-france.png" group-title="Музыка",Trace Urban France
+#EXTVLCOPT:http-referrer=https://trace.plus
+#EXTHTTP:{"Referer": "https://trace.plus"}
 https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="5597" tvg-name="Trace Urban HD" tvg-logo="https://ntvampire.github.io/IPTV/logos/trace-urban-hd.png" group-title="Музыка",Trace Urban HD
 https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8
 
-#EXTINF:-1 tvg-id="xite-hits" tvg-name="XITE Hits UK" tvg-logo="https://ntvampire.github.io/IPTV/logos/xite-hits.png" group-title="Музыка",XITE Hits UK
-https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8
-
 #EXTINF:-1 tvg-id="zhara" tvg-name="Жара" tvg-logo="https://abc.doas.top/picons/zhara.png" group-title="Музыка" audio-track="rus",Жара
 https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
 
-#EXTINF:-1 tvg-id="muztv" tvg-name="Муз-ТВ (Архив)" tvg-logo="https://abc.doas.top/picons/muztv.png" group-title="Музыка" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Муз-ТВ (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+#EXTINF:-1 tvg-id="897" tvg-name="Муз-ТВ" tvg-logo="http://epg.one/img2/897.png" group-title="Музыка" audio-track="rus",Муз-ТВ
+http://31.131.141.195:8000/play/2100/index.m3u8
 
 #EXTINF:-1 tvg-id="muztv" tvg-name="Муз-ТВ +7 (Архив)" tvg-logo="https://abc.doas.top/picons/muztv.png" group-title="Музыка" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Муз-ТВ +7 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_7/variant.m3u8
 
-#EXTINF:-1 tvg-id="5369" tvg-name="Страна FM" tvg-logo="http://epg.one/img2/5369.png" group-title="Музыка" audio-track="rus",Страна FM
+#EXTINF:-1 tvg-id="897" tvg-name="Муз-ТВ HD" tvg-logo="http://epg.one/img2/897.png" group-title="Музыка" audio-track="rus",Муз-ТВ HD
+https://cdn.rostelekom-cdn.sbs/live/AM7j1GIFww8qpVpq.m3u8
+
+#EXTINF:-1 tvg-id="la-minor" tvg-name="Музыка Live" tvg-logo="https://abc.doas.top/picons/la-minor.png" group-title="Музыка",Музыка Live
+http://176.113.48.221:8986/84
+
+#EXTINF:-1 tvg-id="muzyka-pervogo" tvg-name="Музыка Первого" tvg-logo="https://abc.doas.top/picons/muzyka-pervogo.png" group-title="Музыка",Музыка Первого
+http://91.205.196.18:8000/play/a01y
+
+#EXTINF:-1 tvg-id="О!2" tvg-name="О!2" group-title="Музыка" audio-track="rus",О!2
+https://flussonic.mkpnet.ru/tv-0294ab1062723c48/video.m3u8
+
+#EXTINF:-1 tvg-id="Первый музыкальный" tvg-name="Первый музыкальный" group-title="Музыка",Первый музыкальный
+http://hz1.teleport.cc/HLS/HD.m3u8
+
+#EXTINF:-1 tvg-id="Первый музыкальный HD" tvg-name="Первый музыкальный HD" group-title="Музыка",Первый музыкальный HD
+http://rtmp.one.by:1300
+
+#EXTINF:-1 tvg-id="Первый музыкальный Россия" tvg-name="Первый музыкальный Россия" group-title="Музыка",Первый музыкальный Россия
+http://rtmp.one.by:2200
+
+#EXTINF:-1 tvg-id="Первый музыкальный Россия HD" tvg-name="Первый музыкальный Россия HD" group-title="Музыка",Первый музыкальный Россия HD
+http://rtmp.one.by:2300
+
+#EXTINF:-1 tvg-id="Страна FM" tvg-name="Страна FM" group-title="Музыка" audio-track="rus",Страна FM
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ТНТ Music" tvg-name="ТНТ Music" group-title="Музыка" audio-track="rus",ТНТ Music
-http://tntm.mediacdn.ru/cdn/tntmusic/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="ТНТ Music" tvg-name="ТНТ Music" group-title="Музыка",ТНТ Music
+http://185.121.1.163:8083/THTMusic/index.m3u8
 
-#EXTINF:-1 tvg-id="2na2" tvg-name="2x2 (Архив)" tvg-logo="https://abc.doas.top/picons/2na2.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",2x2 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
+#EXTINF:-1 tvg-id="2na2" tvg-name="2x2" tvg-logo="https://abc.doas.top/picons/2na2.png" group-title="Развлекательные" audio-track="rus",2x2
+http://tv.ttk.mx:9099
 
 #EXTINF:-1 tvg-id="2na2" tvg-name="2x2 HD" tvg-logo="https://abc.doas.top/picons/2na2.png" group-title="Развлекательные" audio-track="rus",2x2 HD
 http://185.23.80.23:8080/2x2/index.m3u8
 
+#EXTINF:-1 tvg-id="Epic" tvg-name="Epic" tvg-logo="https://abc.doas.top/picons/epic.png" group-title="Развлекательные",Epic
+https://cdn.rostelekom-cdn.sbs/live/ITOD_HetFWMqD7R_.m3u8
+
 #EXTINF:-1 tvg-id="fashion-tv" tvg-name="Fashion TV" tvg-logo="https://abc.doas.top/picons/fashion-tv.png" group-title="Развлекательные" audio-track="rus",Fashion TV
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="fashion-tv" tvg-name="Fashion TV HD" tvg-logo="https://abc.doas.top/picons/fashion-tv.png" group-title="Развлекательные" audio-track="rus",Fashion TV HD
-http://fashionlive.mediacdn.ru/cdn/fashiontv/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="Joy Cook HD" tvg-name="Joy Cook HD" group-title="Развлекательные" audio-track="rus",Joy Cook HD
-https://stitch.teletarget.ru/peerstv/joycook/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3ODU1OTc1NjAsImlhdCI6MTc4NTUxMTE2MCwiY2lkIjo2LCJ1aWQiOjEwNzI5NjE3ODMsInJlZyI6ZmFsc2UsImlwIjo2MzQxMjMwMTQsImFkdWx0IjpmYWxzZX0.211efclKzqg4kUp9tgCIRpNjpgYCiqSRb7xrYMriIPo
-
 #EXTINF:-1 tvg-id="rtg-hd" tvg-name="RTG" tvg-logo="https://abc.doas.top/picons/rtg-hd.png" group-title="Развлекательные" audio-track="rus",RTG
-http://178.124.153.123:44400/rtg
+http://194.158.222.36:6039/
 
-#EXTINF:-1 tvg-id="tvmchannel" tvg-name="TVM Channel" tvg-logo="https://abc.doas.top/picons/tvmchannel.png" group-title="Развлекательные" audio-track="rus",TVM Channel
-http://cdn-01.bonus-tv.ru/tvm_edge/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-id="tlc" tvg-name="TLC HD" tvg-logo="https://abc.doas.top/picons/tlc.png" group-title="Развлекательные" audio-track="rus",TLC HD
+https://cdn.rostelekom-cdn.sbs/live/0O4gp66s9Jjc3MYk.m3u8
+
+#EXTINF:-1 tvg-id="tvmchannel" tvg-name="TVM Channel" tvg-logo="https://abc.doas.top/picons/tvmchannel.png" group-title="Развлекательные",TVM Channel
+http://cdn-01.bonus-tv.ru/tvm_edge/index.m3u8
 
 #EXTINF:-1 tvg-id="world-fashion-channel" tvg-name="World Fashion Channel" tvg-logo="https://abc.doas.top/picons/world-fashion-channel.png" group-title="Развлекательные" audio-track="rus",World Fashion Channel
 http://cdn.wfc.tv/cdn/stream-rus-720p.m3u8
@@ -420,10 +658,34 @@ http://cdn.wfc.tv/cdn/stream-rus-1080p.m3u8
 #EXTINF:-1 tvg-id="avto24" tvg-name="Авто 24" tvg-logo="https://abc.doas.top/picons/avto24.png" group-title="Развлекательные" audio-track="rus",Авто 24
 https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
 
+#EXTINF:-1 tvg-id="avto-plus" tvg-name="Авто Плюс" tvg-logo="https://abc.doas.top/picons/avto-plus.png" group-title="Развлекательные",Авто Плюс
+http://178.217.49.14:6001/play/120/index.m3u8
+
+#EXTINF:-1 tvg-id="anekdottv" tvg-name="Анекдот ТВ HD" tvg-logo="https://abc.doas.top/picons/anekdottv.png" group-title="Развлекательные",Анекдот ТВ HD
+https://cdn.rostelekom-cdn.sbs/live/Tm7Gq2yV9TKU25v8.m3u8
+
 #EXTINF:-1 tvg-id="bobior" tvg-name="Бобер" tvg-logo="https://abc.doas.top/picons/bobior.png" group-title="Развлекательные" audio-track="rus",Бобер
 http://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
 
-#EXTINF:-1 tvg-id="domashny" tvg-name="Домашний" tvg-logo="https://abc.doas.top/picons/domashny.png" group-title="Развлекательные" audio-track="rus",Домашний
+#EXTINF:-1 tvg-id="voprosy-i-otvety" tvg-name="Вопросы и ответы" tvg-logo="https://abc.doas.top/picons/voprosy-i-otvety.png" group-title="Развлекательные",Вопросы и ответы
+http://178.217.49.14:6001/play/60/index.m3u8
+
+#EXTINF:-1 tvg-id="vremia" tvg-name="Время" tvg-logo="https://abc.doas.top/picons/vremia.png" group-title="Развлекательные" audio-track="rus",Время
+http://45.11.139.43:8555/vremya/index.m3u8
+
+#EXTINF:-1 tvg-id="glazami-turista" tvg-name="Глазами туриста HD" tvg-logo="https://abc.doas.top/picons/glazami-turista.png" group-title="Развлекательные",Глазами туриста HD
+https://cdn.rostelekom-cdn.sbs/live/Brupr2ezVoGl8cO1.m3u8
+
+#EXTINF:-1 tvg-id="2483" tvg-name="Дикая охота HD" tvg-logo="http://epg.one/img2/2483.png" group-title="Развлекательные" audio-track="rus",Дикая охота HD
+https://cdn.rostelekom-cdn.sbs/live/cKCGeNdrEJHa-XtU.m3u8
+
+#EXTINF:-1 tvg-id="2484" tvg-name="Дикая рыбалка HD" tvg-logo="http://epg.one/img2/2484.png" group-title="Развлекательные",Дикая рыбалка HD
+https://cdn.rostelekom-cdn.sbs/live/-_ZZHLMgsf6KwZFu.m3u8
+
+#EXTINF:-1 tvg-id="dikiy" tvg-name="Дикий" tvg-logo="https://abc.doas.top/picons/dikiy.png" group-title="Развлекательные",Дикий
+http://176.113.48.221:8986/80
+
+#EXTINF:-1 tvg-id="domashny" tvg-name="Домашний" tvg-logo="https://abc.doas.top/picons/domashny.png" group-title="Развлекательные",Домашний
 http://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
 
 #EXTINF:-1 tvg-id="domashny" tvg-name="Домашний (Архив)" tvg-logo="https://abc.doas.top/picons/domashny.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Домашний (Архив)
@@ -431,25 +693,38 @@ http://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 
-#EXTINF:-1 tvg-id="domashny-pl7" tvg-name="Домашний +7 (Архив)" tvg-logo="https://abc.doas.top/picons/domashny-pl7.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Домашний +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_7/variant.m3u8
+#EXTINF:-1 tvg-id="domashny-int" tvg-name="Домашний Int." tvg-logo="https://abc.doas.top/picons/domashny-int.png" group-title="Развлекательные",Домашний Int.
+https://cdn.rostelekom-cdn.sbs/live/H0GKepyDObA0jtvG.m3u8
 
-#EXTINF:-1 tvg-id="eda" tvg-name="Еда" tvg-logo="https://abc.doas.top/picons/eda.png" group-title="Развлекательные" audio-track="rus",Еда
-http://88.218.242.237:8001/eda
+#EXTINF:-1 tvg-id="drive" tvg-name="Драйв" tvg-logo="https://abc.doas.top/picons/drive.png" group-title="Развлекательные",Драйв
+http://tv.ttk.mx:9039
+
+#EXTINF:-1 tvg-id="eda" tvg-name="Еда" tvg-logo="https://abc.doas.top/picons/eda.png" group-title="Развлекательные",Еда
+https://cdn.rostelekom-cdn.sbs/live/Tn54QbM8aRPSHg7l.m3u8
+
+#EXTINF:-1 tvg-id="zhivi" tvg-name="Живи! HD" tvg-logo="https://abc.doas.top/picons/zhivi.png" group-title="Развлекательные",Живи! HD
+http://176.113.48.221:8986/55
 
 #EXTINF:-1 tvg-id="zagorodnaya-zhizn" tvg-name="Загородная жизнь" tvg-logo="https://abc.doas.top/picons/zagorodnaya-zhizn.png" group-title="Развлекательные" audio-track="rus",Загородная жизнь
 http://185.57.68.33/40/mpegts
 
-#EXTINF:-1 tvg-id="kaleydoskop-tv" tvg-name="Калейдоскоп ТВ" tvg-logo="https://abc.doas.top/picons/kaleydoskop-tv.png" group-title="Развлекательные" audio-track="rus",Калейдоскоп ТВ
+#EXTINF:-1 tvg-id="zagorodny" tvg-name="Загородный HD" tvg-logo="https://abc.doas.top/picons/zagorodny.png" group-title="Развлекательные",Загородный HD
+https://cdn.rostelekom-cdn.sbs/live/EnqjobTDoUod9VFb.m3u8
+
+#EXTINF:-1 tvg-id="kaleydoskop-tv" tvg-name="Калейдоскоп ТВ" tvg-logo="https://abc.doas.top/picons/kaleydoskop-tv.png" group-title="Развлекательные",Калейдоскоп ТВ
 http://cdn-01.bonus-tv.ru/Kaleidoskop_edge/index.m3u8
+
+#EXTINF:-1 tvg-id="kvn-tv" tvg-name="КВН ТВ" tvg-logo="https://abc.doas.top/picons/kvn-tv.png" group-title="Развлекательные",КВН ТВ
+https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="krasnaya-linia" tvg-name="Красная линия" tvg-logo="https://abc.doas.top/picons/krasnaya-linia.png" group-title="Развлекательные",Красная линия
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 
-#EXTINF:-1 tvg-id="muzhskoy" tvg-name="Мужской" tvg-logo="https://abc.doas.top/picons/muzhskoy.png" group-title="Развлекательные" audio-track="rus",Мужской
-http://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
+#EXTINF:-1 tvg-id="kuxnia-tv" tvg-name="Кухня" tvg-logo="https://abc.doas.top/picons/kuxnia-tv.png" group-title="Развлекательные",Кухня
+http://91.205.196.18:8000/play/a02b
+
+#EXTINF:-1 tvg-id="muzhskoy" tvg-name="Мужской" tvg-logo="https://abc.doas.top/picons/muzhskoy.png" group-title="Развлекательные",Мужской
+https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 
 #EXTINF:-1 tvg-id="nasha-tema" tvg-name="Наша тема" tvg-logo="https://abc.doas.top/picons/nasha-tema.png" group-title="Развлекательные" audio-track="rus",Наша тема
 http://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8
@@ -457,8 +732,8 @@ http://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8
 #EXTINF:-1 tvg-id="nasha-tema" tvg-name="Наша тема HD" tvg-logo="https://abc.doas.top/picons/nasha-tema.png" group-title="Развлекательные" audio-track="rus",Наша тема HD
 http://live-3.otcnet.ru/nashatema/index.m3u8
 
-#EXTINF:-1 tvg-id="НТВ-Право" tvg-name="НТВ-Право" group-title="Развлекательные" audio-track="rus",НТВ-Право
-http://cdn.ntv.ru/th_pravo/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="НТВ-Право" tvg-name="НТВ-Право" group-title="Развлекательные",НТВ-Право
+http://cdn.ntv.ru/th_pravo/mono.m3u8
 
 #EXTINF:-1 tvg-id="НТВ-Стиль" tvg-name="НТВ-Стиль" group-title="Развлекательные" audio-track="rus",НТВ-Стиль
 http://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
@@ -466,19 +741,26 @@ http://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="oruzhie" tvg-name="Оружие" tvg-logo="https://abc.doas.top/picons/oruzhie.png" group-title="Развлекательные" audio-track="rus",Оружие
 http://194.158.222.36:6093/
 
-#EXTINF:-1 tvg-id="oxota-i-rybalka" tvg-name="Охота и рыбалка" tvg-logo="https://abc.doas.top/picons/oxota-i-rybalka.png" group-title="Развлекательные" audio-track="rus",Охота и рыбалка
-http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 tvg-id="oxota-i-rybalka" tvg-name="Охота и рыбалка" tvg-logo="https://abc.doas.top/picons/oxota-i-rybalka.png" group-title="Развлекательные",Охота и рыбалка
+http://85.117.61.84/oxotaribalka/index.m3u8
 
-#EXTINF:-1 tvg-id="prodvizhenie" tvg-name="Продвижение" tvg-logo="https://abc.doas.top/picons/prodvizhenie.png" group-title="Развлекательные" audio-track="rus",Продвижение
+#EXTINF:-1 tvg-id="oxotnik-i-rybolov-hd" tvg-name="Охотник и рыболов HD" tvg-logo="https://abc.doas.top/picons/oxotnik-i-rybolov-hd.png" group-title="Развлекательные",Охотник и рыболов HD
+https://cdn.rostelekom-cdn.sbs/live/eRHIBEVOAUbHUL8-.m3u8
+
+#EXTINF:-1 tvg-id="Перец Int." tvg-name="Перец Int." group-title="Развлекательные",Перец Int.
+http://91.205.196.18:8000/play/a01d
+
+#EXTINF:-1 tvg-id="Пес и Ко" tvg-name="Пес и Ко" group-title="Развлекательные" audio-track="rus",Пес и Ко
+http://88.218.242.237:8001/pes-i-ko
+
+#EXTINF:-1 tvg-id="poexali" tvg-name="Поехали!" tvg-logo="https://abc.doas.top/picons/poexali.png" group-title="Развлекательные" audio-track="rus",Поехали!
+http://5.188.159.128:8070/bridgetv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="prodvizhenie" tvg-name="Продвижение" tvg-logo="https://abc.doas.top/picons/prodvizhenie.png" group-title="Развлекательные",Продвижение
 http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
 
 #EXTINF:-1 tvg-id="piatnica" tvg-name="Пятница!" tvg-logo="https://abc.doas.top/picons/piatnica.png" group-title="Развлекательные" audio-track="rus",Пятница!
 http://31.131.141.195:8000/play/2060/index.m3u8
-
-#EXTINF:-1 tvg-id="piatnica" tvg-name="Пятница! (Архив)" tvg-logo="https://abc.doas.top/picons/piatnica.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Пятница! (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
 
 #EXTINF:-1 tvg-id="piatnica-pl7" tvg-name="Пятница! +7 (Архив)" tvg-logo="https://abc.doas.top/picons/piatnica-pl7.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Пятница! +7 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
@@ -488,11 +770,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_7/variant.m3u8
 #EXTINF:-1 tvg-id="Россия Культура" tvg-name="Россия Культура" group-title="Развлекательные" audio-track="rus",Россия Культура
 http://flussonic.mkpnet.ru/tv-111deaa2142146ee/video.m3u8
 
-#EXTINF:-1 tvg-id="kultura" tvg-name="Россия Культура (Архив)" tvg-logo="https://abc.doas.top/picons/kultura.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия Культура (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
-
 #EXTINF:-1 tvg-id="kultura-pl7" tvg-name="Россия Культура +7 (Архив)" tvg-logo="https://abc.doas.top/picons/kultura-pl7.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия Культура +7 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
@@ -501,92 +778,102 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_7/variant.m3u8
 #EXTINF:-1 tvg-id="Россия Культура HD" tvg-name="Россия Культура HD" group-title="Развлекательные" audio-track="rus",Россия Культура HD
 https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 
+#EXTINF:-1 tvg-id="oxotnik-i-rybolov" tvg-name="Рыболов HD" tvg-logo="https://abc.doas.top/picons/oxotnik-i-rybolov.png" group-title="Развлекательные",Рыболов HD
+https://cdn.rostelekom-cdn.sbs/live/CsMbLAnVWqH_OdLv.m3u8
+
+#EXTINF:-1 tvg-id="sarafan" tvg-name="Сарафан" tvg-logo="https://abc.doas.top/picons/sarafan.png" group-title="Развлекательные" audio-track="rus",Сарафан
+http://tv.ttk.mx:9044
+
+#EXTINF:-1 tvg-id="sts" tvg-name="СТС" tvg-logo="https://abc.doas.top/picons/sts.png" group-title="Развлекательные",СТС
+http://85.117.61.84/sts/index.m3u8
+
 #EXTINF:-1 tvg-id="sts" tvg-name="СТС (Архив)" tvg-logo="https://abc.doas.top/picons/sts.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",СТС (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
 
-#EXTINF:-1 tvg-id="sts-pl7" tvg-name="СТС +7 (Архив)" tvg-logo="https://abc.doas.top/picons/sts-pl7.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",СТС +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_STS_7/variant.m3u8
+#EXTINF:-1 tvg-id="sts" tvg-name="СТС HD" tvg-logo="https://abc.doas.top/picons/sts.png" group-title="Развлекательные",СТС HD
+http://91.205.196.18:8000/play/a019
 
 #EXTINF:-1 tvg-id="СТС Int." tvg-name="СТС Int." group-title="Развлекательные" audio-track="rus",СТС Int.
 http://178.134.1.158:8081/CTC/index.m3u8
 
-#EXTINF:-1 tvg-id="sts-love" tvg-name="СТС Love" tvg-logo="https://abc.doas.top/picons/sts-love.png" group-title="Развлекательные" audio-track="rus",СТС Love
-https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
+#EXTINF:-1 tvg-id="sts-love" tvg-name="СТС Love" tvg-logo="https://abc.doas.top/picons/sts-love.png" group-title="Развлекательные",СТС Love
+http://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
 
 #EXTINF:-1 tvg-id="sts-love" tvg-name="СТС Love (Архив)" tvg-logo="https://abc.doas.top/picons/sts-love.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",СТС Love (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
 
-#EXTINF:-1 tvg-id="sts-love-pl7" tvg-name="СТС Love +7 (Архив)" tvg-logo="https://abc.doas.top/picons/sts-love-pl7.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",СТС Love +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_7/variant.m3u8
-
-#EXTINF:-1 tvg-id="super" tvg-name="Суббота!" tvg-logo="https://abc.doas.top/picons/subbota.png" group-title="Развлекательные" audio-track="rus",Суббота!
-http://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
+#EXTINF:-1 tvg-id="super" tvg-name="Суббота!" tvg-logo="https://abc.doas.top/picons/subbota.png" group-title="Развлекательные",Суббота!
+http://tv.ttk.mx:9105
 
 #EXTINF:-1 tvg-id="super" tvg-name="Суббота! (Архив)" tvg-logo="https://abc.doas.top/picons/subbota.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Суббота! (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
 
-#EXTINF:-1 tvg-id="super-pl7" tvg-name="Суббота! +7 (Архив)" tvg-logo="https://abc.doas.top/picons/subbota-pl7.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Суббота! +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_7/variant.m3u8
+#EXTINF:-1 tvg-id="texno-24" tvg-name="Т24" tvg-logo="https://abc.doas.top/picons/texno-24.png" group-title="Развлекательные" audio-track="rus",Т24
+http://tv.ttk.mx:9056
 
-#EXTINF:-1 tvg-id="tv3-ru" tvg-name="ТВ3" tvg-logo="https://abc.doas.top/picons/tv3-ru.png" group-title="Развлекательные" audio-track="rus",ТВ3
-https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8
+#EXTINF:-1 tvg-id="tv3-ru" tvg-name="ТВ3" tvg-logo="https://abc.doas.top/picons/tv3-ru.png" group-title="Развлекательные",ТВ3
+http://91.205.196.18:8000/play/a02p
 
 #EXTINF:-1 tvg-id="tv3-ru" tvg-name="ТВ3 (Архив)" tvg-logo="https://abc.doas.top/picons/tv3-ru.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТВ3 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
 
-#EXTINF:-1 tvg-id="tv3-ru-pl7" tvg-name="ТВ3 +7 (Архив)" tvg-logo="https://abc.doas.top/picons/tv3-ru-pl7.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТВ3 +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_7/variant.m3u8
+#EXTINF:-1 tvg-id="teatr" tvg-name="Театр" tvg-logo="https://abc.doas.top/picons/teatr.png" group-title="Развлекательные",Театр
+https://cdn.rostelekom-cdn.sbs/live/e0SrDjakVqv1ML2N.m3u8
+
+#EXTINF:-1 tvg-id="telekafe" tvg-name="Телекафе" tvg-logo="https://abc.doas.top/picons/telekafe.png" group-title="Развлекательные" audio-track="rus",Телекафе
+http://176.113.48.221:8986/62
+
+#EXTINF:-1 tvg-id="teleputeshestvia" tvg-name="Телепутешествия" tvg-logo="https://abc.doas.top/picons/teleputeshestvia.png" group-title="Развлекательные",Телепутешествия
+https://cdn.rostelekom-cdn.sbs/live/VAKZmSovoMeufxQR.m3u8
+
+#EXTINF:-1 tvg-id="tnt" tvg-name="ТНТ" tvg-logo="https://abc.doas.top/picons/tnt.png" group-title="Развлекательные" audio-track="rus",ТНТ
+http://85.117.61.84/tnt/index.m3u8
 
 #EXTINF:-1 tvg-id="tnt" tvg-name="ТНТ (Архив)" tvg-logo="https://abc.doas.top/picons/tnt.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
 
-#EXTINF:-1 tvg-id="tnt-pl7" tvg-name="ТНТ +7 (Архив)" tvg-logo="https://abc.doas.top/picons/tnt-pl7.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_7/variant.m3u8
+#EXTINF:-1 tvg-id="tnt" tvg-name="ТНТ HD" tvg-logo="https://abc.doas.top/picons/tnt.png" group-title="Развлекательные" audio-track="rus",ТНТ HD
+https://cdn.rostelekom-cdn.sbs/live/JXTZJBcwFk5nPgn1.m3u8
 
-#EXTINF:-1 tvg-id="tnt4" tvg-name="ТНТ4 (Архив)" tvg-logo="https://abc.doas.top/picons/tnt4.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ4 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
+#EXTINF:-1 tvg-id="ТНТ Int. HD" tvg-name="ТНТ Int. HD" group-title="Развлекательные",ТНТ Int. HD
+https://cdn.rostelekom-cdn.sbs/live/841Fzvodb3DffZZ-.m3u8
+
+#EXTINF:-1 tvg-id="tnt4" tvg-name="ТНТ4" tvg-logo="https://abc.doas.top/picons/tnt4.png" group-title="Развлекательные" audio-track="rus",ТНТ4
+http://85.117.61.84/tnt4/index.m3u8
 
 #EXTINF:-1 tvg-id="tnt4-pl7" tvg-name="ТНТ4 +7 (Архив)" tvg-logo="https://abc.doas.top/picons/tnt4-pl7.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ4 +7 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_7/variant.m3u8
 
-#EXTINF:-1 tvg-id="Тонус" tvg-name="Тонус" group-title="Развлекательные" audio-track="rus",Тонус
+#EXTINF:-1 tvg-id="Тонус" tvg-name="Тонус" group-title="Развлекательные",Тонус
 http://194.143.148.28:8080/Mir24/mpegts
 
-#EXTINF:-1 tvg-id="che" tvg-name="Че! (Архив)" tvg-logo="https://abc.doas.top/picons/che.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Че! (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
+#EXTINF:-1 tvg-id="2457" tvg-name="Точка ТВ" tvg-logo="http://epg.one/img2/2457.png" group-title="Развлекательные",Точка ТВ
+http://tv.ttk.mx:9073
+
+#EXTINF:-1 tvg-id="usadba" tvg-name="Усадьба" tvg-logo="https://abc.doas.top/picons/usadba.png" group-title="Развлекательные" audio-track="rus",Усадьба
+http://176.113.48.221:8986/188
+
+#EXTINF:-1 tvg-id="che" tvg-name="Че" tvg-logo="https://abc.doas.top/picons/che.png" group-title="Развлекательные" audio-track="rus",Че
+http://91.205.196.18:8000/play/a01e
 
 #EXTINF:-1 tvg-id="che-pl7" tvg-name="Че! +7 (Архив)" tvg-logo="https://abc.doas.top/picons/che-pl7.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Че! +7 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8
 
-#EXTINF:-1 tvg-id="898" tvg-name="Ю ТВ" tvg-logo="http://epg.one/img2/898.png" group-title="Развлекательные" audio-track="rus",Ю ТВ
+#EXTINF:-1 tvg-id="898" tvg-name="Ю ТВ" tvg-logo="http://epg.one/img2/898.png" group-title="Развлекательные",Ю ТВ
 http://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
 
 #EXTINF:-1 tvg-id="yu" tvg-name="Ю ТВ (Архив)" tvg-logo="https://abc.doas.top/picons/yu.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Ю ТВ (Архив)
@@ -594,19 +881,32 @@ http://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
 
-#EXTINF:-1 tvg-id="yu-pl7" tvg-name="Ю ТВ +7 (Архив)" tvg-logo="https://abc.doas.top/picons/yu-pl7.png" group-title="Развлекательные" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Ю ТВ +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
-
 #EXTINF:-1 tvg-id="360-podmoskovie" tvg-name="360°" tvg-logo="https://abc.doas.top/picons/360-podmoskovie.png" group-title="Познавательные" audio-track="rus",360°
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/tracks-v3a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="360-podmoskovie" tvg-name="360° HD" tvg-logo="https://abc.doas.top/picons/360-podmoskovie.png" group-title="Познавательные" audio-track="rus",360° HD
-https://edge-tv-ll.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/0.m3u8
+http://tv.ttk.mx:9088
+
+#EXTINF:-1 tvg-id="365-dnej" tvg-name="365 дней" tvg-logo="https://abc.doas.top/picons/365-dnej.png" group-title="Познавательные" audio-track="rus",365 дней
+http://176.113.48.221:8986/135
+
+#EXTINF:-1 tvg-id="Animal Planet HD" tvg-name="Animal Planet HD" group-title="Познавательные" audio-track="rus",Animal Planet HD
+http://91.205.196.18:8000/play/a029
+
+#EXTINF:-1 tvg-id="big-planet" tvg-name="Big Planet" tvg-logo="https://abc.doas.top/picons/big-planet.png" group-title="Познавательные" audio-track="rus",Big Planet
+http://176.113.48.221:8986/87
+
+#EXTINF:-1 tvg-id="curiosity-stream" tvg-name="Curiosity Stream HD" tvg-logo="https://abc.doas.top/picons/curiosity-stream.png" group-title="Познавательные",Curiosity Stream HD
+http://88.218.242.237:8001/Curiosity_Stream_HD
+
+#EXTINF:-1 tvg-id="docubox-hd" tvg-name="DocuBox" tvg-logo="https://abc.doas.top/picons/docubox-hd.png" group-title="Познавательные",DocuBox
+https://cdn.rostelekom-cdn.sbs/live/zx95g_74nJlxp6yF.m3u8
+
+#EXTINF:-1 tvg-id="love-nature-4k" tvg-name="Love Nature" tvg-logo="https://abc.doas.top/picons/love-nature-4k.png" group-title="Познавательные",Love Nature
+https://jmp2.uk/stvp-USBA3400003IP
 
 #EXTINF:-1 tvg-id="Luxury" tvg-name="Luxury" tvg-logo="https://abc.doas.top/picons/luxury.png" group-title="Познавательные" audio-track="rus",Luxury
-http://s1.tv-nano.com/Luxury_rec/video.m3u8
+https://s1.tv-nano.com/Luxury_rec/tracks-v3a1/index.m3u8
 
 #EXTINF:-1 tvg-id="2428" tvg-name="Nano" tvg-logo="http://epg.one/img2/2428.png" group-title="Познавательные" audio-track="rus",Nano
 http://178.134.1.158:8081/nano/index.m3u8
@@ -614,11 +914,17 @@ http://178.134.1.158:8081/nano/index.m3u8
 #EXTINF:-1 tvg-id="nano-hd" tvg-name="Nano HD" tvg-logo="https://abc.doas.top/picons/nano-hd.png" group-title="Познавательные" audio-track="rus",Nano HD
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 
+#EXTINF:-1 tvg-id="national-geographic" tvg-name="National Geographic" tvg-logo="https://abc.doas.top/picons/national-geographic.png" group-title="Познавательные",National Geographic
+http://91.205.196.18:8000/play/a024
+
+#EXTINF:-1 tvg-id="National Geographic Wild" tvg-name="National Geographic Wild" group-title="Познавательные" audio-track="rus",National Geographic Wild
+http://91.205.196.18:8000/play/a02a
+
 #EXTINF:-1 tvg-id="RTД" tvg-name="RTД" group-title="Познавательные" audio-track="rus",RTД
-http://rt-doc.rttv.com/dvr/rtdru/rtdru720.m3u8
+http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
 
 #EXTINF:-1 tvg-id="RTД HD" tvg-name="RTД HD" group-title="Познавательные" audio-track="rus",RTД HD
-http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
+https://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8
 
 #EXTINF:-1 tvg-id="the-explorers" tvg-name="The Explorers" tvg-logo="https://abc.doas.top/picons/the-explorers.png" group-title="Познавательные" audio-track="rus",The Explorers
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
@@ -626,41 +932,65 @@ https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772a
 #EXTINF:-1 tvg-id="the-explorers" tvg-name="The Explorers HD" tvg-logo="https://abc.doas.top/picons/the-explorers.png" group-title="Познавательные" audio-track="rus",The Explorers HD
 http://88.218.242.237:8001/The_Explorers_HD
 
-#EXTINF:-1 tvg-id="tv-brics" tvg-name="TV BRICS HD" tvg-logo="https://abc.doas.top/picons/tv-brics.png" group-title="Познавательные" audio-track="rus",TV BRICS HD
+#EXTINF:-1 tvg-id="tv-brics" tvg-name="TV BRICS" tvg-logo="https://abc.doas.top/picons/tv-brics.png" group-title="Познавательные",TV BRICS
 http://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="tv-brics" tvg-name="TV BRICS HD" tvg-logo="https://abc.doas.top/picons/tv-brics.png" group-title="Познавательные",TV BRICS HD
+http://185.23.80.23:8080/TVBRICS/index.m3u8
 
 #EXTINF:-1 tvg-id="Univer" tvg-name="Univer" group-title="Познавательные" audio-track="rus",Univer
 http://cdn.universmotri.ru/live/mq.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="viasat-explore" tvg-name="viju Explore" tvg-logo="https://abc.doas.top/picons/viasat-explore.png" group-title="Познавательные" audio-track="rus",viju Explore
-https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
+#EXTINF:-1 tvg-id="viasat-explore" tvg-name="viju Explore" tvg-logo="https://abc.doas.top/picons/viasat-explore.png" group-title="Познавательные",viju Explore
+http://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
 
 #EXTINF:-1 tvg-id="viasat-history" tvg-name="viju History" tvg-logo="https://abc.doas.top/picons/viasat-history.png" group-title="Познавательные" audio-track="rus",viju History
 http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 
-#EXTINF:-1 tvg-id="zoopark" tvg-name="Zooпарк" tvg-logo="https://abc.doas.top/picons/zoopark.png" group-title="Познавательные" audio-track="rus",Zooпарк
-http://178.134.1.158:8081/zoopark/index.m3u8
+#EXTINF:-1 tvg-id="viasat-nature" tvg-name="viju Nature" tvg-logo="https://abc.doas.top/picons/viasat-nature.png" group-title="Познавательные",viju Nature
+http://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
 
-#EXTINF:-1 tvg-id="akwatv" tvg-name="Аква ТВ HD" tvg-logo="https://abc.doas.top/picons/akwatv.png" group-title="Познавательные" audio-track="rus",Аква ТВ HD
+#EXTINF:-1 tvg-id="viasat-nature-history-hd" tvg-name="viju+ Planet" tvg-logo="https://abc.doas.top/picons/viasat-nature-history-hd.png" group-title="Познавательные",viju+ Planet
+http://185.249.173.133:3333/play/a07b/index.m3u8
+
+#EXTINF:-1 tvg-id="viasat-nature-history-hd" tvg-name="viju+ Planet HD" tvg-logo="https://abc.doas.top/picons/viasat-nature-history-hd.png" group-title="Познавательные",viju+ Planet HD
+http://176.113.48.221:8986/98
+
+#EXTINF:-1 tvg-id="zoopark" tvg-name="Zooпарк" tvg-logo="https://abc.doas.top/picons/zoopark.png" group-title="Познавательные" audio-track="rus",Zooпарк
+http://85.117.61.84/zoo/index.m3u8
+
+#EXTINF:-1 tvg-id="akwatv" tvg-name="Аква ТВ HD" tvg-logo="https://abc.doas.top/picons/akwatv.png" group-title="Познавательные",Аква ТВ HD
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 
-#EXTINF:-1 tvg-id="art-tv" tvg-name="Арт" tvg-logo="https://abc.doas.top/picons/art-tv.png" group-title="Познавательные" audio-track="rus",Арт
+#EXTINF:-1 tvg-id="arsenaltv" tvg-name="Арсенал HD" tvg-logo="https://abc.doas.top/picons/arsenaltv.png" group-title="Познавательные",Арсенал HD
+https://cdn.rostelekom-cdn.sbs/live/3f7FsDbJJkfSB-Vj.m3u8
+
+#EXTINF:-1 tvg-id="art-tv" tvg-name="Арт" tvg-logo="https://abc.doas.top/picons/art-tv.png" group-title="Познавательные",Арт
 http://185.23.80.23:8080/ART/index.m3u8
 
 #EXTINF:-1 tvg-id="bolshaya-azia" tvg-name="Большая Азия" tvg-logo="https://abc.doas.top/picons/bolshaya-azia.png" group-title="Познавательные" audio-track="rus",Большая Азия
 https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="doktor" tvg-name="Доктор" tvg-logo="https://abc.doas.top/picons/doktor.png" group-title="Познавательные" audio-track="rus",Доктор
+#EXTINF:-1 tvg-id="v-mire-zhivotnyx-hd" tvg-name="В мире животных HD" tvg-logo="https://abc.doas.top/picons/v-mire-zhivotnyx-hd.png" group-title="Познавательные",В мире животных HD
+https://cdn.rostelekom-cdn.sbs/live/WZdo5DrpuerQiaH-.m3u8
+
+#EXTINF:-1 tvg-id="doktor" tvg-name="Доктор" tvg-logo="https://abc.doas.top/picons/doktor.png" group-title="Познавательные",Доктор
 http://45.11.139.43:8555/doctor/index.m3u8
 
-#EXTINF:-1 tvg-id="dumatv" tvg-name="Дума ТВ" tvg-logo="https://abc.doas.top/picons/dumatv.png" group-title="Познавательные" audio-track="rus",Дума ТВ
-http://185.23.80.23:8080/DumaTV/index.m3u8
+#EXTINF:-1 tvg-id="domashnie-zhivotnye" tvg-name="Домашние животные" tvg-logo="https://abc.doas.top/picons/domashnie-zhivotnye.png" group-title="Познавательные",Домашние животные
+http://tv.ttk.mx:9035
 
-#EXTINF:-1 tvg-id="ege-tv" tvg-name="ЕГЭ ТВ" tvg-logo="https://abc.doas.top/picons/ege-tv.png" group-title="Познавательные" audio-track="rus",ЕГЭ ТВ
+#EXTINF:-1 tvg-id="dumatv" tvg-name="Дума ТВ" tvg-logo="https://abc.doas.top/picons/dumatv.png" group-title="Познавательные" audio-track="rus",Дума ТВ
+http://tv.ttk.mx:9190
+
+#EXTINF:-1 tvg-id="ege-tv" tvg-name="ЕГЭ ТВ" tvg-logo="https://abc.doas.top/picons/ege-tv.png" group-title="Познавательные",ЕГЭ ТВ
 http://tv.streams.baikal-telecom.net:8080/RT_DOC/index.m3u8
 
+#EXTINF:-1 tvg-id="zhivaya-planeta" tvg-name="Живая планета" tvg-logo="https://abc.doas.top/picons/zhivaya-planeta.png" group-title="Познавательные" audio-track="rus",Живая планета
+https://cdn.rostelekom-cdn.sbs/live/AUROCpTCTMOh-DeR.m3u8
+
 #EXTINF:-1 tvg-id="zhivi-aktivno" tvg-name="Живи активно" tvg-logo="https://abc.doas.top/picons/zhivi-aktivno.png" group-title="Познавательные" audio-track="rus",Живи активно
-https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+http://176.113.48.221:8986/55
 
 #EXTINF:-1 tvg-id="zhivi-aktivno" tvg-name="Живи активно HD" tvg-logo="https://abc.doas.top/picons/zhivi-aktivno.png" group-title="Познавательные" audio-track="rus",Живи активно HD
 http://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
@@ -671,23 +1001,41 @@ http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/tracks-v2a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="zvezda-plus" tvg-name="Звезда Плюс HD" tvg-logo="https://abc.doas.top/picons/zvezda-plus.png" group-title="Познавательные" audio-track="rus",Звезда Плюс HD
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="zdorovoe-tv" tvg-name="Здоровое ТВ" tvg-logo="https://abc.doas.top/picons/zdorovoe-tv.png" group-title="Познавательные" audio-track="rus",Здоровое ТВ
-http://flussonic.mkpnet.ru/tv-92fa9d648cab0f3f/video.m3u8
+#EXTINF:-1 tvg-id="zdorovoe-tv" tvg-name="Здоровое ТВ" tvg-logo="https://abc.doas.top/picons/zdorovoe-tv.png" group-title="Познавательные",Здоровое ТВ
+http://178.217.49.14:6001/play/57/index.m3u8
+
+#EXTINF:-1 tvg-id="zdorovoe-tv" tvg-name="Здоровое ТВ HD" tvg-logo="https://abc.doas.top/picons/zdorovoe-tv.png" group-title="Познавательные",Здоровое ТВ HD
+https://flussonic.mkpnet.ru/tv-92fa9d648cab0f3f/video.m3u8
+
+#EXTINF:-1 tvg-id="zootv" tvg-name="Зоо ТВ" tvg-logo="https://abc.doas.top/picons/zootv.png" group-title="Познавательные",Зоо ТВ
+http://85.117.61.84/zoo/index.m3u8
+
+#EXTINF:-1 tvg-id="istoria" tvg-name="История" tvg-logo="https://abc.doas.top/picons/istoria.png" group-title="Познавательные" audio-track="rus",История
+https://cdn.rostelekom-cdn.sbs/live/7IDmoqj1CjbNE-Oz.m3u8
 
 #EXTINF:-1 tvg-id="kongresstv" tvg-name="Конгресс ТВ" tvg-logo="https://abc.doas.top/picons/kongresstv.png" group-title="Познавательные" audio-track="rus",Конгресс ТВ
-https://stitch.teletarget.ru/api/v1/hls/504/135/index.m3u8
+https://live-4.otcnet.ru/504/135/480p/index.m3u8
 
 #EXTINF:-1 tvg-id="kongresstv" tvg-name="Конгресс ТВ HD" tvg-logo="https://abc.doas.top/picons/kongresstv.png" group-title="Познавательные" audio-track="rus",Конгресс ТВ HD
 https://live-4.otcnet.ru/504/135/1080p/index.m3u8
 
+#EXTINF:-1 tvg-id="ministerstvo-idey" tvg-name="Министерство Идей" tvg-logo="https://abc.doas.top/picons/ministerstvo-idey.png" group-title="Познавательные",Министерство Идей
+https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
+
 #EXTINF:-1 tvg-id="moya-planeta" tvg-name="Моя планета" tvg-logo="https://abc.doas.top/picons/moya-planeta.png" group-title="Познавательные" audio-track="rus",Моя планета
 http://vod.tuva.ru/myplanet/index.m3u8
 
+#EXTINF:-1 tvg-id="moya-planeta" tvg-name="Моя планета HD" tvg-logo="https://abc.doas.top/picons/moya-planeta.png" group-title="Познавательные" audio-track="rus",Моя планета HD
+http://tv.ttk.mx:9087
+
+#EXTINF:-1 tvg-id="nauka-20" tvg-name="Наука" tvg-logo="https://abc.doas.top/picons/nauka-20.png" group-title="Познавательные" audio-track="rus",Наука
+http://178.134.1.158:8081/nauka/index.m3u8
+
 #EXTINF:-1 tvg-id="neizvestnaya-planeta" tvg-name="Неизвестная планета" tvg-logo="https://abc.doas.top/picons/neizvestnaya-planeta.png" group-title="Познавательные" audio-track="rus",Неизвестная планета
-https://stitch.teletarget.ru/peerstv/terra/index.m3u8
+http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
 
 #EXTINF:-1 tvg-id="neizvestnaya-planeta" tvg-name="Неизвестная планета HD" tvg-logo="https://abc.doas.top/picons/neizvestnaya-planeta.png" group-title="Познавательные" audio-track="rus",Неизвестная планета HD
-http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
+https://stitch.teletarget.ru/peerstv/terra/index.m3u8
 
 #EXTINF:-1 tvg-id="Неизвестная Россия" tvg-name="Неизвестная Россия" group-title="Познавательные" audio-track="rus",Неизвестная Россия
 http://cdn2.ntv.ru/unknown_russia/tracks-v1a1/mono.m3u8
@@ -695,8 +1043,14 @@ http://cdn2.ntv.ru/unknown_russia/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Неизвестная Россия HD" tvg-name="Неизвестная Россия HD" group-title="Познавательные" audio-track="rus",Неизвестная Россия HD
 http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
 
-#EXTINF:-1 tvg-id="otkryty-mir" tvg-name="Открытый мир" tvg-logo="https://abc.doas.top/picons/otkryty-mir.png" group-title="Познавательные" audio-track="rus",Открытый мир
+#EXTINF:-1 tvg-id="otkryty-mir" tvg-name="Открытый мир" tvg-logo="https://abc.doas.top/picons/otkryty-mir.png" group-title="Познавательные",Открытый мир
 http://v4.proofix.ru/0mir/index.m3u8
+
+#EXTINF:-1 tvg-id="pobeda" tvg-name="Победа" tvg-logo="https://abc.doas.top/picons/pobeda.png" group-title="Познавательные" audio-track="rus",Победа
+https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-3k_v5.m3u8
+
+#EXTINF:-1 tvg-id="Полет ТВ" tvg-name="Полет ТВ" group-title="Познавательные" audio-track="rus",Полет ТВ
+https://cdn.rostelekom-cdn.sbs/live/KnVXTUcdkZ32cCBi.m3u8
 
 #EXTINF:-1 tvg-id="Полет ТВ HD" tvg-name="Полет ТВ HD" group-title="Познавательные" audio-track="rus",Полет ТВ HD
 http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
@@ -704,13 +1058,13 @@ http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
 #EXTINF:-1 tvg-id="prnk-tv" tvg-name="ПРНК" tvg-logo="https://abc.doas.top/picons/prnk-tv.png" group-title="Познавательные" audio-track="rus",ПРНК
 https://serv25.vintera.tv/1pnk/prnk/chunks.m3u8
 
-#EXTINF:-1 tvg-id="2753" tvg-name="Про бизнес" tvg-logo="http://epg.one/img2/2753.png" group-title="Познавательные" audio-track="rus",Про бизнес
-https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
-
 #EXTINF:-1 tvg-id="prosveschenie" tvg-name="Просвещение" tvg-logo="https://abc.doas.top/picons/prosveschenie.png" group-title="Познавательные" audio-track="rus",Просвещение
 https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 
-#EXTINF:-1 tvg-id="Тайны Галактики" tvg-name="Тайны Галактики" group-title="Познавательные" audio-track="rus",Тайны Галактики
+#EXTINF:-1 tvg-id="ratnik" tvg-name="Ратник HD" tvg-logo="https://abc.doas.top/picons/ratnik.png" group-title="Познавательные",Ратник HD
+http://tv.ttk.mx:9106
+
+#EXTINF:-1 tvg-id="Тайны Галактики" tvg-name="Тайны Галактики" group-title="Познавательные",Тайны Галактики
 https://livestream.galaxytv.ug/jikonkone/chunklist_w518448902.m3u8
 
 #EXTINF:-1 tvg-id="terra-inkognita" tvg-name="Терра Инкогнита" tvg-logo="https://abc.doas.top/picons/terra-inkognita.png" group-title="Познавательные" audio-track="rus",Терра Инкогнита
@@ -719,20 +1073,62 @@ http://178.124.153.123:44400/terra
 #EXTINF:-1 tvg-id="terra-inkognita" tvg-name="Терра Инкогнита HD" tvg-logo="https://abc.doas.top/picons/terra-inkognita.png" group-title="Познавательные" audio-track="rus",Терра Инкогнита HD
 http://stitch.teletarget.ru/vintera/terra/index.m3u8
 
+#EXTINF:-1 tvg-id="tochka-otryva" tvg-name="Точка отрыва" tvg-logo="https://abc.doas.top/picons/tochka-otryva.png" group-title="Познавательные" audio-track="rus",Точка отрыва
+http://tv.ttk.mx:9151
+
+#EXTINF:-1 tvg-id="tochka-otryva" tvg-name="Точка отрыва HD" tvg-logo="https://abc.doas.top/picons/tochka-otryva.png" group-title="Познавательные" audio-track="rus",Точка отрыва HD
+https://flussonic.mkpnet.ru/tv-025f6f42ae5bcfc6/video.m3u8
+
 #EXTINF:-1 tvg-id="uspex" tvg-name="Успех" tvg-logo="https://abc.doas.top/picons/uspex.png" group-title="Познавательные" audio-track="rus",Успех
 https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
 
-#EXTINF:-1 tvg-id="Astrakhan.RU Sport" tvg-name="Astrakhan.RU Sport" group-title="Спорт" audio-track="rus",Astrakhan.RU Sport
-http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v5a1/index.m3u8
+#EXTINF:-1 tvg-id="Astrakhan.RU Sport" tvg-name="Astrakhan.RU Sport" group-title="Спорт",Astrakhan.RU Sport
+http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v3a1/index.m3u8
+
+#EXTINF:-1 tvg-id="Astrakhan.RU Sport HD" tvg-name="Astrakhan.RU Sport HD" group-title="Спорт",Astrakhan.RU Sport HD
+http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="Bein Sport Xtra" tvg-name="Bein Sport Xtra" group-title="Спорт",Bein Sport Xtra
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="eurosport1" tvg-name="Eurosport 1" tvg-logo="https://abc.doas.top/picons/eurosport1.png" group-title="Спорт" audio-track="rus",Eurosport 1
-http://85.117.37.43/eurosport1/index.m3u8
+http://88.212.7.14/live/esp1_hun/index.m3u8
+
+#EXTINF:-1 tvg-id="eurosport1" tvg-name="Eurosport 1 HD" tvg-logo="https://abc.doas.top/picons/eurosport1.png" group-title="Спорт" audio-track="rus",Eurosport 1 HD
+http://91.205.196.18:8000/play/a02v
+
+#EXTINF:-1 tvg-id="eurosport2" tvg-name="Eurosport 2" tvg-logo="https://abc.doas.top/picons/eurosport2.png" group-title="Спорт" audio-track="rus",Eurosport 2
+http://88.212.7.14/live/esp2_hun/index.m3u8
 
 #EXTINF:-1 tvg-id="Extreme" tvg-name="Extreme" group-title="Спорт" audio-track="rus",Extreme
 https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
 
-#EXTINF:-1 tvg-id="fastfunbox-hd" tvg-name="Fast&FunBox HD" tvg-logo="https://abc.doas.top/picons/fastfunbox-hd.png" group-title="Спорт" audio-track="rus",Fast&FunBox HD
-https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-id="fightbox-hd" tvg-name="FightBox HD" tvg-logo="https://abc.doas.top/picons/fightbox-hd.png" group-title="Спорт" audio-track="rus",FightBox HD
+https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="2048" tvg-name="KHL" tvg-logo="http://epg.one/img2/2048.png" group-title="Спорт",KHL
+http://85.117.61.84/khl/index.m3u8
+
+#EXTINF:-1 tvg-id="kxl-hd" tvg-name="KHL Prime HD" tvg-logo="https://abc.doas.top/picons/kxl-hd.png" group-title="Спорт" audio-track="rus",KHL Prime HD
+https://cdn.rostelekom-cdn.sbs/live/0a27_704pyJdt4rd.m3u8
+
+#EXTINF:-1 tvg-id="m1global" tvg-name="MMA-TV" tvg-logo="https://abc.doas.top/picons/m1global.png" group-title="Спорт" audio-track="rus",MMA-TV
+http://tv.ttk.mx:9196
+
+#EXTINF:-1 tvg-id="kazsport" tvg-name="QazSport HD" tvg-logo="https://abc.doas.top/picons/kazsport.png" group-title="Спорт",QazSport HD
+http://185.249.173.133:3333/play/a03j/index.m3u8
+
+#EXTINF:-1 tvg-id="russky-ekstrim" tvg-name="Russian Extreme" tvg-logo="https://abc.doas.top/picons/russky-ekstrim.png" group-title="Спорт",Russian Extreme
+http://tv.ttk.mx:9095
+
+#EXTINF:-1 tvg-id="Setanta Sports 2 HD" tvg-name="Setanta Sports 2 HD" group-title="Спорт",Setanta Sports 2 HD
+http://85.117.61.84/setanta2/index.m3u8
+
+#EXTINF:-1 tvg-id="Sky Sports Football" tvg-name="Sky Sports Football" group-title="Спорт",Sky Sports Football
+http://31.43.191.125:8080/restream/restream/1671
+
+#EXTINF:-1 tvg-id="trace-sport-stars" tvg-name="Trace Sport Stars" tvg-logo="https://abc.doas.top/picons/trace-sport-stars.png" group-title="Спорт",Trace Sport Stars
+http://176.113.48.221:8986/63
 
 #EXTINF:-1 tvg-id="viasat-sport" tvg-name="viju+ Sport" tvg-logo="https://abc.doas.top/picons/viasat-sport.png" group-title="Спорт" audio-track="rus",viju+ Sport
 http://178.134.1.158:8081/viasatsport/index.m3u8
@@ -748,28 +1144,59 @@ http://31.131.141.195:8000/play/1030/index.m3u8
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
 
-#EXTINF:-1 tvg-id="match-tv" tvg-name="Матч! +7 (Архив)" tvg-logo="https://abc.doas.top/picons/match-tv.png" group-title="Спорт" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Матч! +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV_7/variant.m3u8
-
 #EXTINF:-1 tvg-id="match-arena" tvg-name="Матч! Арена" tvg-logo="https://abc.doas.top/picons/match-arena.png" group-title="Спорт" audio-track="rus",Матч! Арена
 https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
 
-#EXTINF:-1 tvg-id="match-igra" tvg-name="Матч! Игра" tvg-logo="https://abc.doas.top/picons/match-igra.png" group-title="Спорт" audio-track="rus",Матч! Игра
+#EXTINF:-1 tvg-id="match-boets" tvg-name="Матч! Боец" tvg-logo="https://abc.doas.top/picons/match-boec.png" group-title="Спорт" audio-track="rus",Матч! Боец
+https://flussonic.mkpnet.ru/tv-133ecd12e3cf15b3/video.m3u8
+
+#EXTINF:-1 tvg-id="match-boets" tvg-name="Матч! Боец HD" tvg-logo="https://abc.doas.top/picons/match-boec.png" group-title="Спорт" audio-track="rus",Матч! Боец HD
+http://91.205.196.18:8000/play/a02s
+
+#EXTINF:-1 tvg-id="match-igra" tvg-name="Матч! Игра" tvg-logo="https://abc.doas.top/picons/match-igra.png" group-title="Спорт",Матч! Игра
 https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
 
-#EXTINF:-1 tvg-id="match-premier" tvg-name="Матч! Премьер" tvg-logo="https://abc.doas.top/picons/match-premiere.png" group-title="Спорт" audio-track="rus",Матч! Премьер
-https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
+#EXTINF:-1 tvg-id="match-igra" tvg-name="Матч! Игра HD" tvg-logo="https://abc.doas.top/picons/match-igra.png" group-title="Спорт",Матч! Игра HD
+http://185.37.150.38/test/index.m3u8
+
+#EXTINF:-1 tvg-id="match-planeta" tvg-name="Матч! Планета" tvg-logo="https://abc.doas.top/picons/match-planeta.png" group-title="Спорт" audio-track="rus",Матч! Планета
+https://cdn.rostelekom-cdn.sbs/live/s6r3h91ErGjI6qKh.m3u8
+
+#EXTINF:-1 tvg-id="match-premier" tvg-name="Матч! Премьер" tvg-logo="https://abc.doas.top/picons/match-premiere.png" group-title="Спорт",Матч! Премьер
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+
+#EXTINF:-1 tvg-id="match-premier" tvg-name="Матч! Премьер HD" tvg-logo="https://abc.doas.top/picons/match-premiere.png" group-title="Спорт",Матч! Премьер HD
+http://91.205.196.18:8000/play/a03l
+
+#EXTINF:-1 tvg-id="match-nash-sport" tvg-name="Матч! Страна" tvg-logo="https://abc.doas.top/picons/match-strana.png" group-title="Спорт" audio-track="rus",Матч! Страна
+https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
+
+#EXTINF:-1 tvg-id="match-football1" tvg-name="Матч! Футбол 1" tvg-logo="https://abc.doas.top/picons/match-football1.png" group-title="Спорт" audio-track="rus",Матч! Футбол 1
+http://91.205.196.18:8000/play/a02z
+
+#EXTINF:-1 tvg-id="match-football1" tvg-name="Матч! Футбол 1 HD" tvg-logo="https://abc.doas.top/picons/match-football1.png" group-title="Спорт" audio-track="rus",Матч! Футбол 1 HD
+http://tv.ttk.mx:9114
+
+#EXTINF:-1 tvg-id="match-football2" tvg-name="Матч! Футбол 2" tvg-logo="https://abc.doas.top/picons/match-football2.png" group-title="Спорт" audio-track="rus",Матч! Футбол 2
+http://tv.ttk.mx:9111
+
+#EXTINF:-1 tvg-id="match-football3" tvg-name="Матч! Футбол 3" tvg-logo="https://abc.doas.top/picons/match-football3.png" group-title="Спорт" audio-track="rus",Матч! Футбол 3
+http://185.57.68.33/110/mpegts
 
 #EXTINF:-1 tvg-id="match-football3" tvg-name="Матч! Футбол 3 HD" tvg-logo="https://abc.doas.top/picons/match-football3.png" group-title="Спорт" audio-track="rus",Матч! Футбол 3 HD
 http://176.100.46.245:90/matchfootball3/index.m3u8
 
+#EXTINF:-1 tvg-id="Спорт ТВ HD" tvg-name="Спорт ТВ HD" group-title="Спорт",Спорт ТВ HD
+http://media1.skifnet.by/sporttv/index.m3u8
+
 #EXTINF:-1 tvg-id="9112" tvg-name="Старт Триумф HD" tvg-logo="http://epg.one/img2/9112.png" group-title="Спорт" audio-track="rus",Старт Триумф HD
 http://88.218.242.237:8001/Start_Triumf_HD
 
+#EXTINF:-1 tvg-id="Футбол" tvg-name="Футбол" group-title="Спорт",Футбол
+http://tv.ttk.mx:9065
+
 #EXTINF:-1 tvg-id="360-news" tvg-name="360° Новости" tvg-logo="https://abc.doas.top/picons/360-news.png" group-title="Новости" audio-track="rus",360° Новости
-https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/2.m3u8
+http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/tracks-v3a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="360-news" tvg-name="360° Новости HD" tvg-logo="https://abc.doas.top/picons/360-news.png" group-title="Новости" audio-track="rus",360° Новости HD
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
@@ -780,17 +1207,26 @@ http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 #EXTINF:-1 tvg-id="izvestia" tvg-name="Известия HD" tvg-logo="https://abc.doas.top/picons/izvestia.png" group-title="Новости" audio-track="rus",Известия HD
 http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
 
-#EXTINF:-1 tvg-id="krik-tv" tvg-name="Крик ТВ HD" tvg-logo="https://abc.doas.top/picons/krik-tv.png" group-title="Новости" audio-track="rus",Крик ТВ HD
+#EXTINF:-1 tvg-id="krik-tv" tvg-name="Крик ТВ" tvg-logo="https://abc.doas.top/picons/krik-tv.png" group-title="Новости" audio-track="rus",Крик ТВ
 http://cdn-01.bonus-tv.ru:80/kriktv_edge/index.m3u8
 
+#EXTINF:-1 tvg-id="krik-tv" tvg-name="Крик ТВ HD" tvg-logo="https://abc.doas.top/picons/krik-tv.png" group-title="Новости" audio-track="rus",Крик ТВ HD
+http://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
+
 #EXTINF:-1 tvg-id="mir-24" tvg-name="Мир 24" tvg-logo="https://abc.doas.top/picons/mir-24.png" group-title="Новости" audio-track="rus",Мир 24
-https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+http://178.134.1.158:8081/MIR24/index.m3u8
 
 #EXTINF:-1 tvg-id="mir-24" tvg-name="Мир 24 HD" tvg-logo="https://abc.doas.top/picons/mir-24.png" group-title="Новости" audio-track="rus",Мир 24 HD
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Первый информационный" tvg-name="Первый информационный" group-title="Новости" audio-track="rus",Первый информационный
+http://194.158.222.36:6105/
 
 #EXTINF:-1 tvg-id="rbk" tvg-name="РБК" tvg-logo="https://abc.doas.top/picons/rbk.png" group-title="Новости" audio-track="rus",РБК
 http://online-video.rbc.ru/spb/rbctv_spb.m3u8
+
+#EXTINF:-1 tvg-id="rbk" tvg-name="РБК HD" tvg-logo="https://abc.doas.top/picons/rbk.png" group-title="Новости" audio-track="rus",РБК HD
+http://online.video.rbc.ru/online2/rbctv_1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="rossia-24" tvg-name="Россия 24" tvg-logo="https://abc.doas.top/picons/rossia-24.png" group-title="Новости" audio-track="rus",Россия 24
 https://stream.smotrim.ru/hls2/russia_24/playlist_3.m3u8
@@ -800,13 +1236,8 @@ https://stream.smotrim.ru/hls2/russia_24/playlist_3.m3u8
 #EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
 
-#EXTINF:-1 tvg-id="rossia-24-pl7" tvg-name="Россия 24 +7 (Архив)" group-title="Новости" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия 24 +7 (Архив)
-#EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
-#EXTHTTP:{"User-Agent": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"}
-http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24_7/variant.m3u8
-
 #EXTINF:-1 tvg-id="rossia-24" tvg-name="Россия 24 HD" tvg-logo="https://abc.doas.top/picons/rossia-24.png" group-title="Новости" audio-track="rus",Россия 24 HD
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 
-#EXTINF:-1 tvg-id="ТАСС" tvg-name="ТАСС" group-title="Новости" audio-track="rus",ТАСС
+#EXTINF:-1 tvg-id="ТАСС" tvg-name="ТАСС" group-title="Новости",ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/playlist.m3u8
